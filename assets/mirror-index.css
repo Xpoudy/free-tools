@@ -1,0 +1,6 @@
+body{background:#050912;color:#e2e8f0;font-family:system-ui,sans-serif}
+.mirror-directory{padding:3rem 0;max-width:70rem;margin:auto;width:calc(100% - 2rem)}
+.mirror-directory ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem;list-style:none;padding:0}
+.mirror-directory li{padding:1rem;border:1px solid #253244;background:#0a0f1d;border-radius:14px}
+.mirror-directory a,.mirror-origin a{color:#00f5d4;text-decoration:underline}
+.mirror-directory li p{margin:.55rem 0;color:#cbd5e1}
