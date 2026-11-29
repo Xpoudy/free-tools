@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "slug": "cold-email-volume-calculator",
+    "title": "Cold Email Volume Calculator",
+    "summary": "Size a mailbox pool from total message demand.",
+    "official_url": "https://xpoudy.com/tools/cold-email-volume-calculator/",
+    "module": "calculators"
+  }
+]

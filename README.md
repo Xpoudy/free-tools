@@ -1,7 +1,9 @@
-# Xpoudy free tools
+# Xpoudy tools for email and lead data
 
-Open-source browser tools for email deliverability, DNS, lead lists and outreach planning.
+Browser tools for checking a contact export, planning outreach and diagnosing mail setup. Each page includes a practical decision you can work through.
 
-Individual tool guides and worked examples will be added in scheduled releases.
+Run `python3 -m http.server 8000` from this directory and open `http://localhost:8000/`. Tools that query public records disclose their network use next to the form.
 
-[Visit the Xpoudy toolbox](https://xpoudy.com/tools/).
+- [Cold Email Volume Calculator](tools/cold-email-volume-calculator/README.md) · [Live tool](https://xpoudy.com/tools/cold-email-volume-calculator/)
+
+[MIT license](LICENSE). Third-party notices are in [assets](assets/).

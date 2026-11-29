@@ -1,0 +1,14 @@
+.tool-search{max-width:36rem;margin:0 0 1.2rem}
+.tool-search p{min-height:1.2em;margin-top:.4rem;font-size:.82rem}
+.tool-recents{margin-bottom:1rem}
+.tool-recents h2{font-size:1rem;margin-bottom:.55rem}
+.tool-recents ul{list-style:none;padding:0;margin:0}
+.tool-recents li{display:flex}
+.result .record-output{max-height:25rem;overflow:auto}
+.result table td{white-space:pre-line}
+.toolbox-preview{display:block;margin:.8rem 0;max-width:100%;min-height:12rem;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.toolbox-inbox{max-width:100%;margin:.65rem 0;padding:.65rem .8rem;border:1px solid var(--line);border-radius:12px;background:#0C1629;overflow:hidden}
+.toolbox-inbox-narrow{width:18rem}
+.toolbox-inbox p,.toolbox-inbox-subject,.toolbox-inbox strong{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.toolbox-inbox p{font-size:.81rem}
+.toolbox-qr{display:block;max-width:min(100%,16rem);height:auto;margin:.8rem 0;border-radius:10px}
