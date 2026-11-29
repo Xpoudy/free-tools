@@ -5,5 +5,12 @@
     "summary": "Size a mailbox pool from total message demand.",
     "official_url": "https://xpoudy.com/tools/cold-email-volume-calculator/",
     "module": "calculators"
+  },
+  {
+    "slug": "cold-email-cost-calculator",
+    "title": "Cold Email Cost Calculator",
+    "summary": "Build an outreach budget that includes staff time.",
+    "official_url": "https://xpoudy.com/tools/cold-email-cost-calculator/",
+    "module": "calculators"
   }
 ]
