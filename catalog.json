@@ -12,5 +12,12 @@
     "summary": "Build an outreach budget that includes staff time.",
     "official_url": "https://xpoudy.com/tools/cold-email-cost-calculator/",
     "module": "calculators"
+  },
+  {
+    "slug": "cold-email-roi-calculator",
+    "title": "Cold Email ROI Calculator",
+    "summary": "Estimate the meeting target from gross profit per sale.",
+    "official_url": "https://xpoudy.com/tools/cold-email-roi-calculator/",
+    "module": "calculators"
   }
 ]
