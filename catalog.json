@@ -61,5 +61,12 @@
     "summary": "Review the draft for edits a reader will notice.",
     "official_url": "https://xpoudy.com/tools/cold-email-checker/",
     "module": "copy"
+  },
+  {
+    "slug": "spintax-tester",
+    "title": "Spintax Tester and Previewer",
+    "summary": "Count variant paths and read the surrounding sentence as each term changes.",
+    "official_url": "https://xpoudy.com/tools/spintax-tester/",
+    "module": "copy"
   }
 ]

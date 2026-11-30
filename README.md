@@ -13,5 +13,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Bulk Email Syntax Checker](tools/email-syntax-checker/README.md) · [Live tool](https://xpoudy.com/tools/email-syntax-checker/)
 - [Mail Merge Field Checker](tools/mail-merge-preview/README.md) · [Live tool](https://xpoudy.com/tools/mail-merge-preview/)
 - [Cold Email Copy Checker](tools/cold-email-checker/README.md) · [Live tool](https://xpoudy.com/tools/cold-email-checker/)
+- [Spintax Tester and Previewer](tools/spintax-tester/README.md) · [Live tool](https://xpoudy.com/tools/spintax-tester/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
