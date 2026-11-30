@@ -54,5 +54,12 @@
     "summary": "Use the CSV your campaign will actually load.",
     "official_url": "https://xpoudy.com/tools/mail-merge-preview/",
     "module": "copy"
+  },
+  {
+    "slug": "cold-email-checker",
+    "title": "Cold Email Copy Checker",
+    "summary": "Review the draft for edits a reader will notice.",
+    "official_url": "https://xpoudy.com/tools/cold-email-checker/",
+    "module": "copy"
   }
 ]
