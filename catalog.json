@@ -33,5 +33,12 @@
     "summary": "Pick the winning row before cleaning a list.",
     "official_url": "https://xpoudy.com/tools/csv-duplicate-remover/",
     "module": "lists"
+  },
+  {
+    "slug": "csv-compare",
+    "title": "CSV Compare Tool for Lead Lists",
+    "summary": "Reconcile a CRM export against the file it replaced.",
+    "official_url": "https://xpoudy.com/tools/csv-compare/",
+    "module": "lists"
   }
 ]

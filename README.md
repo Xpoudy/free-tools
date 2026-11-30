@@ -9,5 +9,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Cold Email ROI Calculator](tools/cold-email-roi-calculator/README.md) · [Live tool](https://xpoudy.com/tools/cold-email-roi-calculator/)
 - [Lead CSV Preflight Checker](tools/csv-preflight-checker/README.md) · [Live tool](https://xpoudy.com/tools/csv-preflight-checker/)
 - [CSV Duplicate Remover](tools/csv-duplicate-remover/README.md) · [Live tool](https://xpoudy.com/tools/csv-duplicate-remover/)
+- [CSV Compare Tool for Lead Lists](tools/csv-compare/README.md) · [Live tool](https://xpoudy.com/tools/csv-compare/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
