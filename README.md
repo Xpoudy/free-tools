@@ -11,5 +11,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [CSV Duplicate Remover](tools/csv-duplicate-remover/README.md) · [Live tool](https://xpoudy.com/tools/csv-duplicate-remover/)
 - [CSV Compare Tool for Lead Lists](tools/csv-compare/README.md) · [Live tool](https://xpoudy.com/tools/csv-compare/)
 - [Bulk Email Syntax Checker](tools/email-syntax-checker/README.md) · [Live tool](https://xpoudy.com/tools/email-syntax-checker/)
+- [Mail Merge Field Checker](tools/mail-merge-preview/README.md) · [Live tool](https://xpoudy.com/tools/mail-merge-preview/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

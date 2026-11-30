@@ -47,5 +47,12 @@
     "summary": "Catch malformed addresses before they reach an import.",
     "official_url": "https://xpoudy.com/tools/email-syntax-checker/",
     "module": "lists"
+  },
+  {
+    "slug": "mail-merge-preview",
+    "title": "Mail Merge Field Checker",
+    "summary": "Use the CSV your campaign will actually load.",
+    "official_url": "https://xpoudy.com/tools/mail-merge-preview/",
+    "module": "copy"
   }
 ]

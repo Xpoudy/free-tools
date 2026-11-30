@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/>
+<title>Mail Merge Field Checker | Xpoudy on GitHub Pages</title>
+<meta content="Use the CSV your campaign will actually load." name="description"/><meta content="index,follow,max-snippet:-1,max-image-preview:large" name="robots"/>
+<link href="https://xpoudy.github.io/free-tools/tools/mail-merge-preview/" rel="canonical"/>
+<meta content="website" property="og:type"/><meta content="Xpoudy" property="og:site_name"/>
+<meta content="Mail Merge Field Checker | Xpoudy on GitHub Pages" property="og:title"/><meta content="Use the CSV your campaign will actually load." property="og:description"/>
+<meta content="https://xpoudy.github.io/free-tools/tools/mail-merge-preview/" property="og:url"/><meta content="https://xpoudy.com/og-image.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/><link href="../../favicon-32x32.png" rel="icon"/>
+<link href="../../assets/tools.css" rel="stylesheet"/>
+<script id="tool-config" type="application/json">{"module": "copy", "action": "mergePreview", "example": {"csv": "email,first_name,company\nmaya@example.com,Maya,Northwind\njo@example.com,,East Bridge\nsam@example.net,Sam,\n", "template": "Hi {{first_name|there}},\n\nIs {{company}} still reviewing its scheduling process?\n\nThanks,\nCasey", "preview_rows": 5}, "exampleLine": "The example renders “Hi Maya” and “Hi there” for a blank first name. It flags an unfilled company in a later row."}</script><script src="../../assets/ui.js" type="module"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><div class="shell header-inner"><a aria-label="Xpoudy homepage" class="brand" href="https://xpoudy.com/">Xp<span>oudy</span></a>
+<nav aria-label="Main navigation"><a href="../../index.html">Free tools</a><a href="https://xpoudy.com/blog/">Blog</a><a class="primary" href="https://xpoudy.com/?signup=1">Get free account <svg aria-hidden="true" fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="17"><path d="M5 12h14m-7-7 7 7-7 7"></path></svg></a></nav></div></header>
+<main data-tool-slug="mail-merge-preview" id="main"><section class="hero"><div class="shell"><nav aria-label="Breadcrumb" class="crumb"><a href="../../index.html">Free tools</a><span>Writing and testing</span></nav>
+<h1>Mail Merge Field Checker</h1><p class="lead">Use the CSV your campaign will actually load.</p><p class="privacy">Free to use. Your inputs stay in this browser tab.</p><p class="mirror-origin"><a href="https://xpoudy.com/tools/mail-merge-preview/">Open Mail Merge Field Checker on Xpoudy</a></p></div></section>
+<div class="shell workspace">
+<form class="panel" id="tool-form" novalidate="">
+<div class="panel-title"><h2>Inputs</h2><button class="secondary" id="load-example" type="button">Try example</button></div>
+<div class="field-grid"><div class="field field-wide" data-field="csv"><label for="field-csv">Contacts CSV</label><textarea aria-describedby="csv-hint" id="field-csv" name="csv" rows="5" spellcheck="false"></textarea><div class="file-pick"><input accept=".csv,.tsv,.txt" aria-label="Open Contacts CSV file" data-read-into="csv" type="file"/></div><p class="field-hint" id="csv-hint">Paste text or open a UTF-8 CSV or TSV file. Files stay in this tab.</p></div><div class="field field-wide" data-field="template"><label for="field-template">Email template</label><textarea aria-describedby="template-hint" id="field-template" name="template" rows="5" spellcheck="false"></textarea><p class="field-hint" id="template-hint">Use {{column}} or {{column|fallback}}.</p></div><div class="field" data-field="preview_rows"><label for="field-preview_rows">Messages to preview</label><input aria-describedby="preview_rows-hint" id="field-preview_rows" inputmode="decimal" name="preview_rows" step="any" type="number" value="5"/><p class="field-hint" id="preview_rows-hint">Enter 1 to 25.</p></div></div>
+<div class="form-actions"><button class="primary" type="submit">Preview messages <svg aria-hidden="true" fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="17"><path d="M5 12h14m-7-7 7 7-7 7"></path></svg></button><button class="secondary" type="reset">Clear</button></div>
+<p class="error" hidden="" id="tool-error" role="alert" tabindex="-1"></p><p aria-live="polite" class="activity" id="tool-activity" role="status"></p>
+<noscript><p>Enable JavaScript to run this tool in your browser.</p></noscript>
+</form>
+<section aria-label="Tool results" class="panel result" data-state="idle" id="tool-output"><h2>Results</h2><p>The example renders “Hi Maya” and “Hi there” for a blank first name. It flags an unfilled company in a later row.</p></section>
+</div><div class="shell tool-reading" data-edition="github"><section class="panel"><h2>Try it with a real task</h2><p>Preview rows with both a usable first name and an empty first name. Fix empty fields with deliberate fallback wording, then read a full rendered message before scheduling.</p></section></div>
+</main>
+<footer><div class="shell footer-inner"><span>© 2026 Xpoudy</span><nav aria-label="Footer">
+<a href="../../index.html">Free tools</a><a href="https://xpoudy.com/blog/outreach-questions/">Outreach questions</a><a href="https://xpoudy.com/privacy-policy/">Privacy</a></nav></div></footer>
+</body></html>
