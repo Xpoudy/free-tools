@@ -19,6 +19,11 @@
       "slug": "csv-preflight-checker",
       "slot": "2026-11-30:04",
       "published_at": "2026-11-30T11:10:37+08:00"
+    },
+    {
+      "slug": "csv-duplicate-remover",
+      "slot": "2026-11-30:05",
+      "published_at": "2026-11-30T13:12:15+08:00"
     }
   ]
 }

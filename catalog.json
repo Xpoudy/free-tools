@@ -26,5 +26,12 @@
     "summary": "Run a lead export through preflight before mapping fields in a CRM.",
     "official_url": "https://xpoudy.com/tools/csv-preflight-checker/",
     "module": "lists"
+  },
+  {
+    "slug": "csv-duplicate-remover",
+    "title": "CSV Duplicate Remover",
+    "summary": "Pick the winning row before cleaning a list.",
+    "official_url": "https://xpoudy.com/tools/csv-duplicate-remover/",
+    "module": "lists"
   }
 ]

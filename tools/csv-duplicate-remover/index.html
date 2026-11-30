@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/>
+<title>CSV Duplicate Remover | Xpoudy on GitHub Pages</title>
+<meta content="Pick the winning row before cleaning a list." name="description"/><meta content="index,follow,max-snippet:-1,max-image-preview:large" name="robots"/>
+<link href="https://xpoudy.github.io/free-tools/tools/csv-duplicate-remover/" rel="canonical"/>
+<meta content="website" property="og:type"/><meta content="Xpoudy" property="og:site_name"/>
+<meta content="CSV Duplicate Remover | Xpoudy on GitHub Pages" property="og:title"/><meta content="Pick the winning row before cleaning a list." property="og:description"/>
+<meta content="https://xpoudy.github.io/free-tools/tools/csv-duplicate-remover/" property="og:url"/><meta content="https://xpoudy.com/og-image.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/><link href="../../favicon-32x32.png" rel="icon"/>
+<link href="../../assets/tools.css" rel="stylesheet"/>
+<script id="tool-config" type="application/json">{"module": "lists", "action": "deduplicate", "example": {"csv": "email,name,company\nmaya@example.com,Maya,Northwind\nMAYA@example.com,,Northwind\nbad address,Jo,East Bridge\nsam@example.net,Sam,\n", "key_column": "email", "keep": "complete", "match_case": "no"}, "exampleLine": "The sample matches Maya’s address across two rows even though one uses uppercase letters."}</script><script src="../../assets/ui.js" type="module"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><div class="shell header-inner"><a aria-label="Xpoudy homepage" class="brand" href="https://xpoudy.com/">Xp<span>oudy</span></a>
+<nav aria-label="Main navigation"><a href="../../index.html">Free tools</a><a href="https://xpoudy.com/blog/">Blog</a><a class="primary" href="https://xpoudy.com/?signup=1">Get free account <svg aria-hidden="true" fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="17"><path d="M5 12h14m-7-7 7 7-7 7"></path></svg></a></nav></div></header>
+<main data-tool-slug="csv-duplicate-remover" id="main"><section class="hero"><div class="shell"><nav aria-label="Breadcrumb" class="crumb"><a href="../../index.html">Free tools</a><span>Lead lists</span></nav>
+<h1>CSV Duplicate Remover</h1><p class="lead">Pick the winning row before cleaning a list.</p><p class="privacy">Free to use. Your inputs stay in this browser tab.</p><p class="mirror-origin"><a href="https://xpoudy.com/tools/csv-duplicate-remover/">Open CSV Duplicate Remover on Xpoudy</a></p></div></section>
+<div class="shell workspace">
+<form class="panel" id="tool-form" novalidate="">
+<div class="panel-title"><h2>Inputs</h2><button class="secondary" id="load-example" type="button">Try example</button></div>
+<div class="field-grid"><div class="field field-wide" data-field="csv"><label for="field-csv">CSV or TSV</label><textarea aria-describedby="csv-hint" id="field-csv" name="csv" rows="5" spellcheck="false"></textarea><div class="file-pick"><input accept=".csv,.tsv,.txt" aria-label="Open CSV or TSV file" data-read-into="csv" type="file"/></div><p class="field-hint" id="csv-hint">Paste text or open a UTF-8 CSV or TSV file. Files stay in this tab.</p></div><div class="field" data-field="key_column"><label for="field-key_column">Match column</label><input aria-describedby="key_column-hint" autocomplete="off" id="field-key_column" name="key_column" spellcheck="false" type="text" value="email"/><p class="field-hint" id="key_column-hint">Use a unique contact ID or email column.</p></div><div class="field" data-field="keep"><label for="field-keep">Keep which duplicate?</label><select id="field-keep" name="keep"><option selected="" value="first">First row</option><option value="last">Last row</option><option value="complete">Most complete row</option></select></div><div class="field" data-field="match_case"><label for="field-match_case">Match capitalization exactly</label><select id="field-match_case" name="match_case"><option selected="" value="no">No</option><option value="yes">Yes</option></select></div></div>
+<div class="form-actions"><button class="primary" type="submit">Remove duplicates <svg aria-hidden="true" fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="17"><path d="M5 12h14m-7-7 7 7-7 7"></path></svg></button><button class="secondary" type="reset">Clear</button></div>
+<p class="error" hidden="" id="tool-error" role="alert" tabindex="-1"></p><p aria-live="polite" class="activity" id="tool-activity" role="status"></p>
+<noscript><p>Enable JavaScript to run this tool in your browser.</p></noscript>
+</form>
+<section aria-label="Tool results" class="panel result" data-state="idle" id="tool-output"><h2>Results</h2><p>The sample matches Maya’s address across two rows even though one uses uppercase letters.</p></section>
+</div><div class="shell tool-reading" data-edition="github"><section class="panel"><h2>Try it with a real task</h2><p>If an old export and a recent enrichment both contain a contact, sort the known-good copy into the position your keep rule uses. Review the separate audit before importing.</p></section></div>
+</main>
+<footer><div class="shell footer-inner"><span>© 2026 Xpoudy</span><nav aria-label="Footer">
+<a href="../../index.html">Free tools</a><a href="https://xpoudy.com/blog/outreach-questions/">Outreach questions</a><a href="https://xpoudy.com/privacy-policy/">Privacy</a></nav></div></footer>
+</body></html>
