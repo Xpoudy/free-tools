@@ -19,5 +19,12 @@
     "summary": "Estimate the meeting target from gross profit per sale.",
     "official_url": "https://xpoudy.com/tools/cold-email-roi-calculator/",
     "module": "calculators"
+  },
+  {
+    "slug": "csv-preflight-checker",
+    "title": "Lead CSV Preflight Checker",
+    "summary": "Run a lead export through preflight before mapping fields in a CRM.",
+    "official_url": "https://xpoudy.com/tools/csv-preflight-checker/",
+    "module": "lists"
   }
 ]
