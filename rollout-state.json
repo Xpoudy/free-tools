@@ -29,6 +29,11 @@
       "slug": "csv-compare",
       "slot": "2026-11-30:06",
       "published_at": "2026-11-30T15:15:55+08:00"
+    },
+    {
+      "slug": "email-syntax-checker",
+      "slot": "2026-11-30:07",
+      "published_at": "2026-11-30T17:20:34+08:00"
     }
   ]
 }

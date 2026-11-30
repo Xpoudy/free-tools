@@ -10,5 +10,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Lead CSV Preflight Checker](tools/csv-preflight-checker/README.md) · [Live tool](https://xpoudy.com/tools/csv-preflight-checker/)
 - [CSV Duplicate Remover](tools/csv-duplicate-remover/README.md) · [Live tool](https://xpoudy.com/tools/csv-duplicate-remover/)
 - [CSV Compare Tool for Lead Lists](tools/csv-compare/README.md) · [Live tool](https://xpoudy.com/tools/csv-compare/)
+- [Bulk Email Syntax Checker](tools/email-syntax-checker/README.md) · [Live tool](https://xpoudy.com/tools/email-syntax-checker/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

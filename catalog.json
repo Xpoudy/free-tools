@@ -40,5 +40,12 @@
     "summary": "Reconcile a CRM export against the file it replaced.",
     "official_url": "https://xpoudy.com/tools/csv-compare/",
     "module": "lists"
+  },
+  {
+    "slug": "email-syntax-checker",
+    "title": "Bulk Email Syntax Checker",
+    "summary": "Catch malformed addresses before they reach an import.",
+    "official_url": "https://xpoudy.com/tools/email-syntax-checker/",
+    "module": "lists"
   }
 ]
