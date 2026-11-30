@@ -15,5 +15,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Cold Email Copy Checker](tools/cold-email-checker/README.md) · [Live tool](https://xpoudy.com/tools/cold-email-checker/)
 - [Spintax Tester and Previewer](tools/spintax-tester/README.md) · [Live tool](https://xpoudy.com/tools/spintax-tester/)
 - [Email Header Analyzer](tools/email-header-analyzer/README.md) · [Live tool](https://xpoudy.com/tools/email-header-analyzer/)
+- [SPF Record Generator](tools/spf-record-generator/README.md) · [Live tool](https://xpoudy.com/tools/spf-record-generator/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

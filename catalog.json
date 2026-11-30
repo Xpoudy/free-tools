@@ -75,5 +75,12 @@
     "summary": "Open the raw header from a received message and compare the domains attached to each result.",
     "official_url": "https://xpoudy.com/tools/email-header-analyzer/",
     "module": "mail"
+  },
+  {
+    "slug": "spf-record-generator",
+    "title": "SPF Record Generator",
+    "summary": "Edit your existing SPF policy in one record.",
+    "official_url": "https://xpoudy.com/tools/spf-record-generator/",
+    "module": "mail"
   }
 ]
