@@ -68,5 +68,12 @@
     "summary": "Count variant paths and read the surrounding sentence as each term changes.",
     "official_url": "https://xpoudy.com/tools/spintax-tester/",
     "module": "copy"
+  },
+  {
+    "slug": "email-header-analyzer",
+    "title": "Email Header Analyzer",
+    "summary": "Open the raw header from a received message and compare the domains attached to each result.",
+    "official_url": "https://xpoudy.com/tools/email-header-analyzer/",
+    "module": "mail"
   }
 ]
