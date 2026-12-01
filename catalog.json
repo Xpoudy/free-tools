@@ -145,5 +145,12 @@
     "summary": "Review the published records together when bringing a sending domain online.",
     "official_url": "https://xpoudy.com/tools/email-domain-health-checker/",
     "module": "dns"
+  },
+  {
+    "slug": "mx-lookup",
+    "title": "MX Lookup",
+    "summary": "Read MX preference values in ascending order.",
+    "official_url": "https://xpoudy.com/tools/mx-lookup/",
+    "module": "dns"
   }
 ]

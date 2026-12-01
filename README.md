@@ -25,5 +25,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Cold Email A/B Test Calculator](tools/cold-email-ab-test-calculator/README.md) · [Live tool](https://xpoudy.com/tools/cold-email-ab-test-calculator/)
 - [Email Suppression List Checker](tools/email-suppression-list-checker/README.md) · [Live tool](https://xpoudy.com/tools/email-suppression-list-checker/)
 - [Email Domain Health Checker](tools/email-domain-health-checker/README.md) · [Live tool](https://xpoudy.com/tools/email-domain-health-checker/)
+- [MX Lookup](tools/mx-lookup/README.md) · [Live tool](https://xpoudy.com/tools/mx-lookup/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
