@@ -89,6 +89,11 @@
       "slug": "cold-email-reply-rate-calculator",
       "slot": "2026-12-01:08",
       "published_at": "2026-12-01T20:35:45+08:00"
+    },
+    {
+      "slug": "cold-email-ab-test-calculator",
+      "slot": "2026-12-01:09",
+      "published_at": "2026-12-01T22:38:00+08:00"
     }
   ]
 }

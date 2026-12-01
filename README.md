@@ -22,5 +22,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [SMTP Bounce Code Decoder](tools/smtp-bounce-code-decoder/README.md) · [Live tool](https://xpoudy.com/tools/smtp-bounce-code-decoder/)
 - [Email Warmup Readiness Checklist](tools/email-warmup-checklist/README.md) · [Live tool](https://xpoudy.com/tools/email-warmup-checklist/)
 - [Cold Email Reply Rate Calculator](tools/cold-email-reply-rate-calculator/README.md) · [Live tool](https://xpoudy.com/tools/cold-email-reply-rate-calculator/)
+- [Cold Email A/B Test Calculator](tools/cold-email-ab-test-calculator/README.md) · [Live tool](https://xpoudy.com/tools/cold-email-ab-test-calculator/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

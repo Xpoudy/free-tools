@@ -124,5 +124,12 @@
     "summary": "Compare outcomes using unique prospects as the denominator.",
     "official_url": "https://xpoudy.com/tools/cold-email-reply-rate-calculator/",
     "module": "calculators"
+  },
+  {
+    "slug": "cold-email-ab-test-calculator",
+    "title": "Cold Email A/B Test Calculator",
+    "summary": "Plan the group size before assigning prospects.",
+    "official_url": "https://xpoudy.com/tools/cold-email-ab-test-calculator/",
+    "module": "calculators"
   }
 ]
