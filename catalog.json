@@ -110,5 +110,12 @@
     "summary": "Group raw SMTP failures by their meaning before retrying.",
     "official_url": "https://xpoudy.com/tools/smtp-bounce-code-decoder/",
     "module": "mail"
+  },
+  {
+    "slug": "email-warmup-checklist",
+    "title": "Email Warmup Readiness Checklist",
+    "summary": "Review mailbox readiness before increasing campaign activity.",
+    "official_url": "https://xpoudy.com/tools/email-warmup-checklist/",
+    "module": "calculators"
   }
 ]
