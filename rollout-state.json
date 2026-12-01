@@ -84,6 +84,11 @@
       "slug": "email-warmup-checklist",
       "slot": "2026-12-01:07",
       "published_at": "2026-12-01T18:32:11+08:00"
+    },
+    {
+      "slug": "cold-email-reply-rate-calculator",
+      "slot": "2026-12-01:08",
+      "published_at": "2026-12-01T20:35:45+08:00"
     }
   ]
 }

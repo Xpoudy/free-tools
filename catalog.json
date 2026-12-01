@@ -117,5 +117,12 @@
     "summary": "Review mailbox readiness before increasing campaign activity.",
     "official_url": "https://xpoudy.com/tools/email-warmup-checklist/",
     "module": "calculators"
+  },
+  {
+    "slug": "cold-email-reply-rate-calculator",
+    "title": "Cold Email Reply Rate Calculator",
+    "summary": "Compare outcomes using unique prospects as the denominator.",
+    "official_url": "https://xpoudy.com/tools/cold-email-reply-rate-calculator/",
+    "module": "calculators"
   }
 ]
