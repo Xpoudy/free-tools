@@ -103,5 +103,12 @@
     "summary": "Inspect an opt-out message for the HTTPS unsubscribe target and the one-click POST marker.",
     "official_url": "https://xpoudy.com/tools/one-click-unsubscribe-checker/",
     "module": "mail"
+  },
+  {
+    "slug": "smtp-bounce-code-decoder",
+    "title": "SMTP Bounce Code Decoder",
+    "summary": "Group raw SMTP failures by their meaning before retrying.",
+    "official_url": "https://xpoudy.com/tools/smtp-bounce-code-decoder/",
+    "module": "mail"
   }
 ]

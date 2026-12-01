@@ -19,5 +19,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [DMARC Record Generator](tools/dmarc-record-generator/README.md) · [Live tool](https://xpoudy.com/tools/dmarc-record-generator/)
 - [DMARC XML Report Viewer](tools/dmarc-report-viewer/README.md) · [Live tool](https://xpoudy.com/tools/dmarc-report-viewer/)
 - [One-Click Unsubscribe Header Checker](tools/one-click-unsubscribe-checker/README.md) · [Live tool](https://xpoudy.com/tools/one-click-unsubscribe-checker/)
+- [SMTP Bounce Code Decoder](tools/smtp-bounce-code-decoder/README.md) · [Live tool](https://xpoudy.com/tools/smtp-bounce-code-decoder/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
