@@ -64,6 +64,11 @@
       "slug": "dmarc-record-generator",
       "slot": "2026-12-01:03",
       "published_at": "2026-12-01T08:03:02+08:00"
+    },
+    {
+      "slug": "dmarc-report-viewer",
+      "slot": "2026-12-01:04",
+      "published_at": "2026-12-01T10:54:05+08:00"
     }
   ]
 }

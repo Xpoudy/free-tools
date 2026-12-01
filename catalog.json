@@ -89,5 +89,12 @@
     "summary": "Start with a monitoring record when you still need to identify senders.",
     "official_url": "https://xpoudy.com/tools/dmarc-record-generator/",
     "module": "mail"
+  },
+  {
+    "slug": "dmarc-report-viewer",
+    "title": "DMARC XML Report Viewer",
+    "summary": "Open an aggregate report to see which message groups passed alignment and which failed.",
+    "official_url": "https://xpoudy.com/tools/dmarc-report-viewer/",
+    "module": "reports"
   }
 ]
