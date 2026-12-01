@@ -82,5 +82,12 @@
     "summary": "Edit your existing SPF policy in one record.",
     "official_url": "https://xpoudy.com/tools/spf-record-generator/",
     "module": "mail"
+  },
+  {
+    "slug": "dmarc-record-generator",
+    "title": "DMARC Record Generator",
+    "summary": "Start with a monitoring record when you still need to identify senders.",
+    "official_url": "https://xpoudy.com/tools/dmarc-record-generator/",
+    "module": "mail"
   }
 ]

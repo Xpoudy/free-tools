@@ -16,5 +16,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Spintax Tester and Previewer](tools/spintax-tester/README.md) · [Live tool](https://xpoudy.com/tools/spintax-tester/)
 - [Email Header Analyzer](tools/email-header-analyzer/README.md) · [Live tool](https://xpoudy.com/tools/email-header-analyzer/)
 - [SPF Record Generator](tools/spf-record-generator/README.md) · [Live tool](https://xpoudy.com/tools/spf-record-generator/)
+- [DMARC Record Generator](tools/dmarc-record-generator/README.md) · [Live tool](https://xpoudy.com/tools/dmarc-record-generator/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
