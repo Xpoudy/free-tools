@@ -99,6 +99,11 @@
       "slug": "email-suppression-list-checker",
       "slot": "2026-12-02:00",
       "published_at": "2026-12-02T00:42:35+08:00"
+    },
+    {
+      "slug": "email-domain-health-checker",
+      "slot": "2026-12-02:01",
+      "published_at": "2026-12-02T02:48:54+08:00"
     }
   ]
 }

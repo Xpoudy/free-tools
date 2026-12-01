@@ -138,5 +138,12 @@
     "summary": "Compare a lead file with the latest suppression export on your device.",
     "official_url": "https://xpoudy.com/tools/email-suppression-list-checker/",
     "module": "lists"
+  },
+  {
+    "slug": "email-domain-health-checker",
+    "title": "Email Domain Health Checker",
+    "summary": "Review the published records together when bringing a sending domain online.",
+    "official_url": "https://xpoudy.com/tools/email-domain-health-checker/",
+    "module": "dns"
   }
 ]
