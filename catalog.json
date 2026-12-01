@@ -96,5 +96,12 @@
     "summary": "Open an aggregate report to see which message groups passed alignment and which failed.",
     "official_url": "https://xpoudy.com/tools/dmarc-report-viewer/",
     "module": "reports"
+  },
+  {
+    "slug": "one-click-unsubscribe-checker",
+    "title": "One-Click Unsubscribe Header Checker",
+    "summary": "Inspect an opt-out message for the HTTPS unsubscribe target and the one-click POST marker.",
+    "official_url": "https://xpoudy.com/tools/one-click-unsubscribe-checker/",
+    "module": "mail"
   }
 ]

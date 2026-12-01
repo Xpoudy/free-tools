@@ -69,6 +69,11 @@
       "slug": "dmarc-report-viewer",
       "slot": "2026-12-01:04",
       "published_at": "2026-12-01T10:54:05+08:00"
+    },
+    {
+      "slug": "one-click-unsubscribe-checker",
+      "slot": "2026-12-01:05",
+      "published_at": "2026-12-01T12:56:32+08:00"
     }
   ]
 }

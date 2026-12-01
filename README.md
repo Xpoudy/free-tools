@@ -18,5 +18,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [SPF Record Generator](tools/spf-record-generator/README.md) · [Live tool](https://xpoudy.com/tools/spf-record-generator/)
 - [DMARC Record Generator](tools/dmarc-record-generator/README.md) · [Live tool](https://xpoudy.com/tools/dmarc-record-generator/)
 - [DMARC XML Report Viewer](tools/dmarc-report-viewer/README.md) · [Live tool](https://xpoudy.com/tools/dmarc-report-viewer/)
+- [One-Click Unsubscribe Header Checker](tools/one-click-unsubscribe-checker/README.md) · [Live tool](https://xpoudy.com/tools/one-click-unsubscribe-checker/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
