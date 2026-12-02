@@ -180,5 +180,12 @@
     "summary": "Use the d and s tags from a received DKIM signature to look up the corresponding key.",
     "official_url": "https://xpoudy.com/tools/dkim-checker/",
     "module": "dns"
+  },
+  {
+    "slug": "dns-propagation-checker",
+    "title": "DNS Propagation Checker",
+    "summary": "Compare recursive DNS answers during a cutover.",
+    "official_url": "https://xpoudy.com/tools/dns-propagation-checker/",
+    "module": "dns"
   }
 ]
