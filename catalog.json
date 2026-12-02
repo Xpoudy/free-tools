@@ -166,5 +166,12 @@
     "summary": "Inspect the SPF TXT record and follow each include listed in the result.",
     "official_url": "https://xpoudy.com/tools/spf-checker/",
     "module": "dns"
+  },
+  {
+    "slug": "dmarc-checker",
+    "title": "DMARC Checker",
+    "summary": "Look up the DMARC policy and read p after identifying the policy owner.",
+    "official_url": "https://xpoudy.com/tools/dmarc-checker/",
+    "module": "dns"
   }
 ]
