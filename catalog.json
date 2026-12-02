@@ -187,5 +187,12 @@
     "summary": "Compare recursive DNS answers during a cutover.",
     "official_url": "https://xpoudy.com/tools/dns-propagation-checker/",
     "module": "dns"
+  },
+  {
+    "slug": "reverse-dns-lookup",
+    "title": "Reverse DNS Lookup",
+    "summary": "Look up the PTR for a mail server address and compare it with the forward result.",
+    "official_url": "https://xpoudy.com/tools/reverse-dns-lookup/",
+    "module": "dns"
   }
 ]

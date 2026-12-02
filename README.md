@@ -31,5 +31,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [DMARC Checker](tools/dmarc-checker/README.md) · [Live tool](https://xpoudy.com/tools/dmarc-checker/)
 - [DKIM Checker](tools/dkim-checker/README.md) · [Live tool](https://xpoudy.com/tools/dkim-checker/)
 - [DNS Propagation Checker](tools/dns-propagation-checker/README.md) · [Live tool](https://xpoudy.com/tools/dns-propagation-checker/)
+- [Reverse DNS Lookup](tools/reverse-dns-lookup/README.md) · [Live tool](https://xpoudy.com/tools/reverse-dns-lookup/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
