@@ -201,5 +201,12 @@
     "summary": "Review content signals you can actually edit.",
     "official_url": "https://xpoudy.com/tools/email-spam-check/",
     "module": "message"
+  },
+  {
+    "slug": "blocklist-result-decoder",
+    "title": "IP & Domain Blocklist Result Decoder",
+    "summary": "Paste the raw result when a reputation lookup returns a code.",
+    "official_url": "https://xpoudy.com/tools/blocklist-result-decoder/",
+    "module": "message"
   }
 ]
