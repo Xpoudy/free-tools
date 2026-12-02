@@ -152,5 +152,12 @@
     "summary": "Read MX preference values in ascending order.",
     "official_url": "https://xpoudy.com/tools/mx-lookup/",
     "module": "dns"
+  },
+  {
+    "slug": "dns-lookup",
+    "title": "DNS Lookup",
+    "summary": "Query just the record type you are investigating.",
+    "official_url": "https://xpoudy.com/tools/dns-lookup/",
+    "module": "dns"
   }
 ]
