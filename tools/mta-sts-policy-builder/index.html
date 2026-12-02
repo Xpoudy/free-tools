@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/>
+<title>MTA-STS Policy Builder | Xpoudy on GitHub Pages</title>
+<meta content="Generate a testing policy for the MX hostnames your domain actually uses." name="description"/><meta content="index,follow,max-snippet:-1,max-image-preview:large" name="robots"/>
+<link href="https://xpoudy.github.io/free-tools/tools/mta-sts-policy-builder/" rel="canonical"/>
+<meta content="website" property="og:type"/><meta content="Xpoudy" property="og:site_name"/>
+<meta content="MTA-STS Policy Builder | Xpoudy on GitHub Pages" property="og:title"/><meta content="Generate a testing policy for the MX hostnames your domain actually uses." property="og:description"/>
+<meta content="https://xpoudy.github.io/free-tools/tools/mta-sts-policy-builder/" property="og:url"/><meta content="https://xpoudy.com/og-image.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/><link href="../../favicon-32x32.png" rel="icon"/>
+<link href="../../assets/tools.css" rel="stylesheet"/><link href="../../assets/toolbox.css" rel="stylesheet"/>
+<script id="tool-config" type="application/json">{"module": "toolbox-auth", "action": "mtaPolicy", "example": {"mode": "testing", "max_age": "86400", "mx": "mail.example.com", "policy": "version: STSv1\nmode: testing\nmx: mail.example.com\nmax_age: 86400"}, "exampleLine": "The sample produces a one-day testing policy for mail.example.com."}</script><script src="../../assets/toolbox-ui.js" type="module"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><div class="shell header-inner"><a aria-label="Xpoudy homepage" class="brand" href="https://xpoudy.com/">Xp<span>oudy</span></a>
+<nav aria-label="Main navigation"><a href="../../index.html">Free tools</a><a href="https://xpoudy.com/blog/">Blog</a><a class="primary" href="https://xpoudy.com/?signup=1">Get free account <svg aria-hidden="true" fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="17"><path d="M5 12h14m-7-7 7 7-7 7"></path></svg></a></nav></div></header>
+<main data-tool-slug="mta-sts-policy-builder" id="main"><section class="hero"><div class="shell"><nav aria-label="Breadcrumb" class="crumb"><a href="../../index.html">Free tools</a><span>Authentication and transport</span></nav>
+<h1>MTA-STS Policy Builder</h1><p class="lead">Generate a testing policy for the MX hostnames your domain actually uses.</p><p class="privacy">Free to use. Your inputs stay in this browser tab.</p><p class="mirror-origin"><a href="https://xpoudy.com/tools/mta-sts-policy-builder/">Open MTA-STS Policy Builder on Xpoudy</a></p></div></section>
+<div class="shell workspace">
+<form class="panel" id="tool-form" novalidate="">
+<div class="panel-title"><h2>Inputs</h2><button class="secondary" id="load-example" type="button">Try example</button></div>
+<div class="field-grid"><div class="field" data-field="mode"><label for="field-mode">Policy mode</label><select id="field-mode" name="mode"><option selected="" value="testing">testing</option><option value="enforce">enforce</option><option value="none">none</option></select></div><div class="field" data-field="max_age"><label for="field-max_age">Maximum age in seconds</label><input id="field-max_age" inputmode="decimal" name="max_age" step="any" type="number" value=""/></div><div class="field field-wide" data-field="mx"><label for="field-mx">MX hostnames</label><textarea aria-describedby="mx-hint" id="field-mx" name="mx" rows="5" spellcheck="false"></textarea><p class="field-hint" id="mx-hint">One hostname or wildcard per line.</p></div><div class="field field-wide" data-field="policy"><label for="field-policy">Existing policy (optional)</label><textarea id="field-policy" name="policy" rows="5" spellcheck="false"></textarea></div></div>
+<div class="form-actions"><button class="primary" type="submit">Build policy <svg aria-hidden="true" fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="17"><path d="M5 12h14m-7-7 7 7-7 7"></path></svg></button><button class="secondary" type="reset">Clear</button></div>
+<p class="error" hidden="" id="tool-error" role="alert" tabindex="-1"></p><p aria-live="polite" class="activity" id="tool-activity" role="status"></p>
+<noscript><p>Enable JavaScript to run this tool.</p></noscript>
+</form>
+<section aria-label="Tool results" class="panel result" data-state="idle" id="tool-output"><h2>Results</h2><p>The sample produces a one-day testing policy for mail.example.com.</p></section>
+</div><div class="shell tool-reading" data-edition="github"><section class="panel"><h2>Try it with a real task</h2><p>The policy file and the DNS announcement serve separate purposes. Verify both are published before moving policy mode to enforce.</p></section></div>
+</main>
+<footer><div class="shell footer-inner"><span>© 2026 Xpoudy</span><nav aria-label="Footer">
+<a href="../../index.html">Free tools</a><a href="https://xpoudy.com/blog/outreach-questions/">Outreach questions</a><a href="https://xpoudy.com/privacy-policy/">Privacy</a></nav></div></footer>
+</body></html>

@@ -34,5 +34,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Reverse DNS Lookup](tools/reverse-dns-lookup/README.md) · [Live tool](https://xpoudy.com/tools/reverse-dns-lookup/)
 - [Email Spam Check](tools/email-spam-check/README.md) · [Live tool](https://xpoudy.com/tools/email-spam-check/)
 - [IP & Domain Blocklist Result Decoder](tools/blocklist-result-decoder/README.md) · [Live tool](https://xpoudy.com/tools/blocklist-result-decoder/)
+- [MTA-STS Policy Builder](tools/mta-sts-policy-builder/README.md) · [Live tool](https://xpoudy.com/tools/mta-sts-policy-builder/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

@@ -149,6 +149,11 @@
       "slug": "blocklist-result-decoder",
       "slot": "2026-12-03:01",
       "published_at": "2026-12-03T02:41:03+08:00"
+    },
+    {
+      "slug": "mta-sts-policy-builder",
+      "slot": "2026-12-03:02",
+      "published_at": "2026-12-03T05:04:45+08:00"
     }
   ]
 }

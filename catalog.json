@@ -208,5 +208,12 @@
     "summary": "Paste the raw result when a reputation lookup returns a code.",
     "official_url": "https://xpoudy.com/tools/blocklist-result-decoder/",
     "module": "message"
+  },
+  {
+    "slug": "mta-sts-policy-builder",
+    "title": "MTA-STS Policy Builder",
+    "summary": "Generate a testing policy for the MX hostnames your domain actually uses.",
+    "official_url": "https://xpoudy.com/tools/mta-sts-policy-builder/",
+    "module": "toolbox-auth"
   }
 ]
