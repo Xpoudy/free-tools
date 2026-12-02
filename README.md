@@ -32,5 +32,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [DKIM Checker](tools/dkim-checker/README.md) · [Live tool](https://xpoudy.com/tools/dkim-checker/)
 - [DNS Propagation Checker](tools/dns-propagation-checker/README.md) · [Live tool](https://xpoudy.com/tools/dns-propagation-checker/)
 - [Reverse DNS Lookup](tools/reverse-dns-lookup/README.md) · [Live tool](https://xpoudy.com/tools/reverse-dns-lookup/)
+- [Email Spam Check](tools/email-spam-check/README.md) · [Live tool](https://xpoudy.com/tools/email-spam-check/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

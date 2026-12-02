@@ -194,5 +194,12 @@
     "summary": "Look up the PTR for a mail server address and compare it with the forward result.",
     "official_url": "https://xpoudy.com/tools/reverse-dns-lookup/",
     "module": "dns"
+  },
+  {
+    "slug": "email-spam-check",
+    "title": "Email Spam Check",
+    "summary": "Review content signals you can actually edit.",
+    "official_url": "https://xpoudy.com/tools/email-spam-check/",
+    "module": "message"
   }
 ]
