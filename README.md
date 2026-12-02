@@ -27,5 +27,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Email Domain Health Checker](tools/email-domain-health-checker/README.md) · [Live tool](https://xpoudy.com/tools/email-domain-health-checker/)
 - [MX Lookup](tools/mx-lookup/README.md) · [Live tool](https://xpoudy.com/tools/mx-lookup/)
 - [DNS Lookup](tools/dns-lookup/README.md) · [Live tool](https://xpoudy.com/tools/dns-lookup/)
+- [SPF Checker](tools/spf-checker/README.md) · [Live tool](https://xpoudy.com/tools/spf-checker/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

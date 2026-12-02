@@ -159,5 +159,12 @@
     "summary": "Query just the record type you are investigating.",
     "official_url": "https://xpoudy.com/tools/dns-lookup/",
     "module": "dns"
+  },
+  {
+    "slug": "spf-checker",
+    "title": "SPF Checker",
+    "summary": "Inspect the SPF TXT record and follow each include listed in the result.",
+    "official_url": "https://xpoudy.com/tools/spf-checker/",
+    "module": "dns"
   }
 ]
