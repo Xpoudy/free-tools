@@ -173,5 +173,12 @@
     "summary": "Look up the DMARC policy and read p after identifying the policy owner.",
     "official_url": "https://xpoudy.com/tools/dmarc-checker/",
     "module": "dns"
+  },
+  {
+    "slug": "dkim-checker",
+    "title": "DKIM Checker",
+    "summary": "Use the d and s tags from a received DKIM signature to look up the corresponding key.",
+    "official_url": "https://xpoudy.com/tools/dkim-checker/",
+    "module": "dns"
   }
 ]

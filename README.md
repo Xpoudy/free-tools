@@ -29,5 +29,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [DNS Lookup](tools/dns-lookup/README.md) · [Live tool](https://xpoudy.com/tools/dns-lookup/)
 - [SPF Checker](tools/spf-checker/README.md) · [Live tool](https://xpoudy.com/tools/spf-checker/)
 - [DMARC Checker](tools/dmarc-checker/README.md) · [Live tool](https://xpoudy.com/tools/dmarc-checker/)
+- [DKIM Checker](tools/dkim-checker/README.md) · [Live tool](https://xpoudy.com/tools/dkim-checker/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
