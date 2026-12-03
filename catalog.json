@@ -215,5 +215,12 @@
     "summary": "Generate a testing policy for the MX hostnames your domain actually uses.",
     "official_url": "https://xpoudy.com/tools/mta-sts-policy-builder/",
     "module": "toolbox-auth"
+  },
+  {
+    "slug": "tls-rpt-record-checker",
+    "title": "TLS-RPT Record Checker",
+    "summary": "Query the reporting policy under _smtp._tls for the receiving domain.",
+    "official_url": "https://xpoudy.com/tools/tls-rpt-record-checker/",
+    "module": "toolbox-auth"
   }
 ]

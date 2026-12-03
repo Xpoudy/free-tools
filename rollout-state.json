@@ -154,6 +154,11 @@
       "slug": "mta-sts-policy-builder",
       "slot": "2026-12-03:02",
       "published_at": "2026-12-03T05:04:45+08:00"
+    },
+    {
+      "slug": "tls-rpt-record-checker",
+      "slot": "2026-12-03:04",
+      "published_at": "2026-12-03T11:53:03+08:00"
     }
   ]
 }

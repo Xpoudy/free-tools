@@ -35,5 +35,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Email Spam Check](tools/email-spam-check/README.md) · [Live tool](https://xpoudy.com/tools/email-spam-check/)
 - [IP & Domain Blocklist Result Decoder](tools/blocklist-result-decoder/README.md) · [Live tool](https://xpoudy.com/tools/blocklist-result-decoder/)
 - [MTA-STS Policy Builder](tools/mta-sts-policy-builder/README.md) · [Live tool](https://xpoudy.com/tools/mta-sts-policy-builder/)
+- [TLS-RPT Record Checker](tools/tls-rpt-record-checker/README.md) · [Live tool](https://xpoudy.com/tools/tls-rpt-record-checker/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
