@@ -39,5 +39,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [TLS-RPT Report Viewer](tools/tls-rpt-report-viewer/README.md) · [Live tool](https://xpoudy.com/tools/tls-rpt-report-viewer/)
 - [BIMI Record Checker](tools/bimi-record-checker/README.md) · [Live tool](https://xpoudy.com/tools/bimi-record-checker/)
 - [BIMI SVG Validator](tools/bimi-svg-validator/README.md) · [Live tool](https://xpoudy.com/tools/bimi-svg-validator/)
+- [DKIM Key Generator](tools/dkim-key-generator/README.md) · [Live tool](https://xpoudy.com/tools/dkim-key-generator/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

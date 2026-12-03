@@ -243,5 +243,12 @@
     "summary": "Check the SVG before publishing it as a BIMI logo.",
     "official_url": "https://xpoudy.com/tools/bimi-svg-validator/",
     "module": "toolbox-auth"
+  },
+  {
+    "slug": "dkim-key-generator",
+    "title": "DKIM Key Generator",
+    "summary": "Generate a DKIM pair for a signer you manage yourself.",
+    "official_url": "https://xpoudy.com/tools/dkim-key-generator/",
+    "module": "toolbox-auth"
   }
 ]
