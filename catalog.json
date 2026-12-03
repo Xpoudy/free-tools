@@ -222,5 +222,12 @@
     "summary": "Query the reporting policy under _smtp._tls for the receiving domain.",
     "official_url": "https://xpoudy.com/tools/tls-rpt-record-checker/",
     "module": "toolbox-auth"
+  },
+  {
+    "slug": "tls-rpt-report-viewer",
+    "title": "TLS-RPT Report Viewer",
+    "summary": "Find failures by reading session counts and failure types together.",
+    "official_url": "https://xpoudy.com/tools/tls-rpt-report-viewer/",
+    "module": "toolbox-auth"
   }
 ]
