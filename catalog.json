@@ -229,5 +229,12 @@
     "summary": "Find failures by reading session counts and failure types together.",
     "official_url": "https://xpoudy.com/tools/tls-rpt-report-viewer/",
     "module": "toolbox-auth"
+  },
+  {
+    "slug": "bimi-record-checker",
+    "title": "BIMI Record Checker",
+    "summary": "Check the published BIMI record for the selector your team uses.",
+    "official_url": "https://xpoudy.com/tools/bimi-record-checker/",
+    "module": "toolbox-auth"
   }
 ]

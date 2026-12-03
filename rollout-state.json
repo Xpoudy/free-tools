@@ -164,6 +164,11 @@
       "slug": "tls-rpt-report-viewer",
       "slot": "2026-12-03:05",
       "published_at": "2026-12-03T13:58:28+08:00"
+    },
+    {
+      "slug": "bimi-record-checker",
+      "slot": "2026-12-03:06",
+      "published_at": "2026-12-03T16:03:37+08:00"
     }
   ]
 }
