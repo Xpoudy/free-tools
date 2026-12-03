@@ -250,5 +250,12 @@
     "summary": "Generate a DKIM pair for a signer you manage yourself.",
     "official_url": "https://xpoudy.com/tools/dkim-key-generator/",
     "module": "toolbox-auth"
+  },
+  {
+    "slug": "dkim-signature-verifier",
+    "title": "DKIM Signature Verifier",
+    "summary": "Verify a saved signed message with the matching public key.",
+    "official_url": "https://xpoudy.com/tools/dkim-signature-verifier/",
+    "module": "toolbox-auth"
   }
 ]
