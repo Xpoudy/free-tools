@@ -264,5 +264,12 @@
     "summary": "Compare the visible From domain with the authenticated domains.",
     "official_url": "https://xpoudy.com/tools/dmarc-alignment-simulator/",
     "module": "toolbox-auth"
+  },
+  {
+    "slug": "dane-tlsa-inspector",
+    "title": "DANE TLSA Inspector",
+    "summary": "Query TLSA on the SMTP service name, such as _25._tcp.mail.example.com.",
+    "official_url": "https://xpoudy.com/tools/dane-tlsa-inspector/",
+    "module": "toolbox-auth"
   }
 ]
