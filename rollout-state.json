@@ -169,6 +169,11 @@
       "slug": "bimi-record-checker",
       "slot": "2026-12-03:06",
       "published_at": "2026-12-03T16:03:37+08:00"
+    },
+    {
+      "slug": "bimi-svg-validator",
+      "slot": "2026-12-03:07",
+      "published_at": "2026-12-03T18:06:53+08:00"
     }
   ]
 }

@@ -236,5 +236,12 @@
     "summary": "Check the published BIMI record for the selector your team uses.",
     "official_url": "https://xpoudy.com/tools/bimi-record-checker/",
     "module": "toolbox-auth"
+  },
+  {
+    "slug": "bimi-svg-validator",
+    "title": "BIMI SVG Validator",
+    "summary": "Check the SVG before publishing it as a BIMI logo.",
+    "official_url": "https://xpoudy.com/tools/bimi-svg-validator/",
+    "module": "toolbox-auth"
   }
 ]
