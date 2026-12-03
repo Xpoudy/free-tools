@@ -257,5 +257,12 @@
     "summary": "Verify a saved signed message with the matching public key.",
     "official_url": "https://xpoudy.com/tools/dkim-signature-verifier/",
     "module": "toolbox-auth"
+  },
+  {
+    "slug": "dmarc-alignment-simulator",
+    "title": "DMARC Alignment Simulator",
+    "summary": "Compare the visible From domain with the authenticated domains.",
+    "official_url": "https://xpoudy.com/tools/dmarc-alignment-simulator/",
+    "module": "toolbox-auth"
   }
 ]

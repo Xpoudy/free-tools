@@ -184,6 +184,11 @@
       "slug": "dkim-signature-verifier",
       "slot": "2026-12-03:09",
       "published_at": "2026-12-03T22:20:30+08:00"
+    },
+    {
+      "slug": "dmarc-alignment-simulator",
+      "slot": "2026-12-04:00",
+      "published_at": "2026-12-04T00:25:32+08:00"
     }
   ]
 }

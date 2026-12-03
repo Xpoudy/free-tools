@@ -41,5 +41,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [BIMI SVG Validator](tools/bimi-svg-validator/README.md) · [Live tool](https://xpoudy.com/tools/bimi-svg-validator/)
 - [DKIM Key Generator](tools/dkim-key-generator/README.md) · [Live tool](https://xpoudy.com/tools/dkim-key-generator/)
 - [DKIM Signature Verifier](tools/dkim-signature-verifier/README.md) · [Live tool](https://xpoudy.com/tools/dkim-signature-verifier/)
+- [DMARC Alignment Simulator](tools/dmarc-alignment-simulator/README.md) · [Live tool](https://xpoudy.com/tools/dmarc-alignment-simulator/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
