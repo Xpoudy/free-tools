@@ -306,5 +306,12 @@
     "summary": "Generate follow-up dates using the days you can actually send.",
     "official_url": "https://xpoudy.com/tools/follow-up-calendar-generator/",
     "module": "toolbox-campaign"
+  },
+  {
+    "slug": "mailbox-allocation-planner",
+    "title": "Mailbox Allocation Planner",
+    "summary": "Allocate contacts within the mailbox capacity you have entered.",
+    "official_url": "https://xpoudy.com/tools/mailbox-allocation-planner/",
+    "module": "toolbox-campaign"
   }
 ]
