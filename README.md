@@ -44,5 +44,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [DMARC Alignment Simulator](tools/dmarc-alignment-simulator/README.md) · [Live tool](https://xpoudy.com/tools/dmarc-alignment-simulator/)
 - [DANE TLSA Inspector](tools/dane-tlsa-inspector/README.md) · [Live tool](https://xpoudy.com/tools/dane-tlsa-inspector/)
 - [Gmail, Yahoo & Outlook Sender Requirements Checker](tools/email-sender-requirements-checker/README.md) · [Live tool](https://xpoudy.com/tools/email-sender-requirements-checker/)
+- [Email Warmup Schedule Calculator](tools/email-warmup-schedule-calculator/README.md) · [Live tool](https://xpoudy.com/tools/email-warmup-schedule-calculator/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

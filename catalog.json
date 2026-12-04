@@ -278,5 +278,12 @@
     "summary": "Turn sender setup into separate checks.",
     "official_url": "https://xpoudy.com/tools/email-sender-requirements-checker/",
     "module": "toolbox-auth"
+  },
+  {
+    "slug": "email-warmup-schedule-calculator",
+    "title": "Email Warmup Schedule Calculator",
+    "summary": "Model a gradual schedule with the starting count, increment and active days you intend to use.",
+    "official_url": "https://xpoudy.com/tools/email-warmup-schedule-calculator/",
+    "module": "toolbox-campaign"
   }
 ]

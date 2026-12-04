@@ -199,6 +199,11 @@
       "slug": "email-sender-requirements-checker",
       "slot": "2026-12-04:04",
       "published_at": "2026-12-04T11:15:28+08:00"
+    },
+    {
+      "slug": "email-warmup-schedule-calculator",
+      "slot": "2026-12-04:05",
+      "published_at": "2026-12-04T13:20:08+08:00"
     }
   ]
 }
