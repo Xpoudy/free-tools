@@ -327,5 +327,12 @@
     "summary": "Sort bounce records by permanent, temporary and policy signals before making list changes.",
     "official_url": "https://xpoudy.com/tools/bulk-bounce-report-analyzer/",
     "module": "toolbox-campaign"
+  },
+  {
+    "slug": "deliverability-incident-timeline",
+    "title": "Deliverability Incident Timeline",
+    "summary": "Put sending changes and failure observations on one timeline.",
+    "official_url": "https://xpoudy.com/tools/deliverability-incident-timeline/",
+    "module": "toolbox-campaign"
   }
 ]
