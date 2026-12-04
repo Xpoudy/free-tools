@@ -271,5 +271,12 @@
     "summary": "Query TLSA on the SMTP service name, such as _25._tcp.mail.example.com.",
     "official_url": "https://xpoudy.com/tools/dane-tlsa-inspector/",
     "module": "toolbox-auth"
+  },
+  {
+    "slug": "email-sender-requirements-checker",
+    "title": "Gmail, Yahoo & Outlook Sender Requirements Checker",
+    "summary": "Turn sender setup into separate checks.",
+    "official_url": "https://xpoudy.com/tools/email-sender-requirements-checker/",
+    "module": "toolbox-auth"
   }
 ]

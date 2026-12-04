@@ -194,6 +194,11 @@
       "slug": "dane-tlsa-inspector",
       "slot": "2026-12-04:01",
       "published_at": "2026-12-04T02:42:49+08:00"
+    },
+    {
+      "slug": "email-sender-requirements-checker",
+      "slot": "2026-12-04:04",
+      "published_at": "2026-12-04T11:15:28+08:00"
     }
   ]
 }
