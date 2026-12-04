@@ -49,5 +49,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Email Send-Time Zone Converter](tools/email-send-time-zone-converter/README.md) · [Live tool](https://xpoudy.com/tools/email-send-time-zone-converter/)
 - [Follow-Up Calendar Generator](tools/follow-up-calendar-generator/README.md) · [Live tool](https://xpoudy.com/tools/follow-up-calendar-generator/)
 - [Mailbox Allocation Planner](tools/mailbox-allocation-planner/README.md) · [Live tool](https://xpoudy.com/tools/mailbox-allocation-planner/)
+- [Contact Frequency Cap Checker](tools/contact-frequency-cap-checker/README.md) · [Live tool](https://xpoudy.com/tools/contact-frequency-cap-checker/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

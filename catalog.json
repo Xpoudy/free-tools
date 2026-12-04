@@ -313,5 +313,12 @@
     "summary": "Allocate contacts within the mailbox capacity you have entered.",
     "official_url": "https://xpoudy.com/tools/mailbox-allocation-planner/",
     "module": "toolbox-campaign"
+  },
+  {
+    "slug": "contact-frequency-cap-checker",
+    "title": "Contact Frequency Cap Checker",
+    "summary": "Check planned touches across all sequences for the same person.",
+    "official_url": "https://xpoudy.com/tools/contact-frequency-cap-checker/",
+    "module": "toolbox-campaign"
   }
 ]
