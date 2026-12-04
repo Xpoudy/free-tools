@@ -47,5 +47,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Email Warmup Schedule Calculator](tools/email-warmup-schedule-calculator/README.md) · [Live tool](https://xpoudy.com/tools/email-warmup-schedule-calculator/)
 - [Warmup Report Analyzer](tools/warmup-report-analyzer/README.md) · [Live tool](https://xpoudy.com/tools/warmup-report-analyzer/)
 - [Email Send-Time Zone Converter](tools/email-send-time-zone-converter/README.md) · [Live tool](https://xpoudy.com/tools/email-send-time-zone-converter/)
+- [Follow-Up Calendar Generator](tools/follow-up-calendar-generator/README.md) · [Live tool](https://xpoudy.com/tools/follow-up-calendar-generator/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
