@@ -285,5 +285,12 @@
     "summary": "Model a gradual schedule with the starting count, increment and active days you intend to use.",
     "official_url": "https://xpoudy.com/tools/email-warmup-schedule-calculator/",
     "module": "toolbox-campaign"
+  },
+  {
+    "slug": "warmup-report-analyzer",
+    "title": "Warmup Report Analyzer",
+    "summary": "Review warmup activity in date order.",
+    "official_url": "https://xpoudy.com/tools/warmup-report-analyzer/",
+    "module": "toolbox-campaign"
   }
 ]
