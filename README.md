@@ -50,5 +50,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Follow-Up Calendar Generator](tools/follow-up-calendar-generator/README.md) · [Live tool](https://xpoudy.com/tools/follow-up-calendar-generator/)
 - [Mailbox Allocation Planner](tools/mailbox-allocation-planner/README.md) · [Live tool](https://xpoudy.com/tools/mailbox-allocation-planner/)
 - [Contact Frequency Cap Checker](tools/contact-frequency-cap-checker/README.md) · [Live tool](https://xpoudy.com/tools/contact-frequency-cap-checker/)
+- [Bulk Bounce Report Analyzer](tools/bulk-bounce-report-analyzer/README.md) · [Live tool](https://xpoudy.com/tools/bulk-bounce-report-analyzer/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

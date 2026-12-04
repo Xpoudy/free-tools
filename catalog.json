@@ -320,5 +320,12 @@
     "summary": "Check planned touches across all sequences for the same person.",
     "official_url": "https://xpoudy.com/tools/contact-frequency-cap-checker/",
     "module": "toolbox-campaign"
+  },
+  {
+    "slug": "bulk-bounce-report-analyzer",
+    "title": "Bulk Bounce Report Analyzer",
+    "summary": "Sort bounce records by permanent, temporary and policy signals before making list changes.",
+    "official_url": "https://xpoudy.com/tools/bulk-bounce-report-analyzer/",
+    "module": "toolbox-campaign"
   }
 ]
