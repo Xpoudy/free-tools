@@ -292,5 +292,12 @@
     "summary": "Review warmup activity in date order.",
     "official_url": "https://xpoudy.com/tools/warmup-report-analyzer/",
     "module": "toolbox-campaign"
+  },
+  {
+    "slug": "email-send-time-zone-converter",
+    "title": "Email Send-Time Zone Converter",
+    "summary": "Convert a send time with the date and both named time zones.",
+    "official_url": "https://xpoudy.com/tools/email-send-time-zone-converter/",
+    "module": "toolbox-campaign"
   }
 ]
