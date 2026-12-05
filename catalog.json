@@ -390,5 +390,12 @@
     "summary": "Check the draft for HTML and CSS that require fallbacks in email clients.",
     "official_url": "https://xpoudy.com/tools/email-html-compatibility-checker/",
     "module": "toolbox-compose"
+  },
+  {
+    "slug": "email-accessibility-checker",
+    "title": "Email Accessibility Checker",
+    "summary": "Read image descriptions, headings and link labels as part of the email’s content.",
+    "official_url": "https://xpoudy.com/tools/email-accessibility-checker/",
+    "module": "toolbox-compose"
   }
 ]
