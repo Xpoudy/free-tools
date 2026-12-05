@@ -376,5 +376,12 @@
     "summary": "Build a signature with the details readers actually need.",
     "official_url": "https://xpoudy.com/tools/email-signature-generator/",
     "module": "toolbox-compose"
+  },
+  {
+    "slug": "email-html-preview",
+    "title": "HTML Email Preview",
+    "summary": "Preview the draft at a narrow width and read it with remote images disabled.",
+    "official_url": "https://xpoudy.com/tools/email-html-preview/",
+    "module": "toolbox-compose"
   }
 ]
