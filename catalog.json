@@ -362,5 +362,12 @@
     "summary": "Estimate wire size before attaching a large file.",
     "official_url": "https://xpoudy.com/tools/email-attachment-size-calculator/",
     "module": "toolbox-compose"
+  },
+  {
+    "slug": "subject-line-preheader-tester",
+    "title": "Subject Line & Preheader Tester",
+    "summary": "Read the subject and preheader together at a narrow inbox width.",
+    "official_url": "https://xpoudy.com/tools/subject-line-preheader-tester/",
+    "module": "toolbox-compose"
   }
 ]
