@@ -348,5 +348,12 @@
     "summary": "Group logged sends in the recipient time zone to see when activity actually happened.",
     "official_url": "https://xpoudy.com/tools/email-send-time-analyzer/",
     "module": "toolbox-campaign"
+  },
+  {
+    "slug": "eml-viewer",
+    "title": "EML Viewer",
+    "summary": "Open an EML file to see which parts the sender included.",
+    "official_url": "https://xpoudy.com/tools/eml-viewer/",
+    "module": "toolbox-compose"
   }
 ]
