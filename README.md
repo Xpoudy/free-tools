@@ -55,5 +55,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Cold Email Sequence Builder](tools/cold-email-sequence-builder/README.md) · [Live tool](https://xpoudy.com/tools/cold-email-sequence-builder/)
 - [Email Send-Time Analyzer](tools/email-send-time-analyzer/README.md) · [Live tool](https://xpoudy.com/tools/email-send-time-analyzer/)
 - [EML Viewer](tools/eml-viewer/README.md) · [Live tool](https://xpoudy.com/tools/eml-viewer/)
+- [Email Attachment Size Calculator](tools/email-attachment-size-calculator/README.md) · [Live tool](https://xpoudy.com/tools/email-attachment-size-calculator/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

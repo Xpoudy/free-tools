@@ -355,5 +355,12 @@
     "summary": "Open an EML file to see which parts the sender included.",
     "official_url": "https://xpoudy.com/tools/eml-viewer/",
     "module": "toolbox-compose"
+  },
+  {
+    "slug": "email-attachment-size-calculator",
+    "title": "Email Attachment Size Calculator",
+    "summary": "Estimate wire size before attaching a large file.",
+    "official_url": "https://xpoudy.com/tools/email-attachment-size-calculator/",
+    "module": "toolbox-compose"
   }
 ]
