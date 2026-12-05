@@ -383,5 +383,12 @@
     "summary": "Preview the draft at a narrow width and read it with remote images disabled.",
     "official_url": "https://xpoudy.com/tools/email-html-preview/",
     "module": "toolbox-compose"
+  },
+  {
+    "slug": "email-html-compatibility-checker",
+    "title": "Email HTML Compatibility Checker",
+    "summary": "Check the draft for HTML and CSS that require fallbacks in email clients.",
+    "official_url": "https://xpoudy.com/tools/email-html-compatibility-checker/",
+    "module": "toolbox-compose"
   }
 ]

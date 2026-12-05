@@ -59,5 +59,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Subject Line & Preheader Tester](tools/subject-line-preheader-tester/README.md) · [Live tool](https://xpoudy.com/tools/subject-line-preheader-tester/)
 - [Email Signature Generator](tools/email-signature-generator/README.md) · [Live tool](https://xpoudy.com/tools/email-signature-generator/)
 - [HTML Email Preview](tools/email-html-preview/README.md) · [Live tool](https://xpoudy.com/tools/email-html-preview/)
+- [Email HTML Compatibility Checker](tools/email-html-compatibility-checker/README.md) · [Live tool](https://xpoudy.com/tools/email-html-compatibility-checker/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
