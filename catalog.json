@@ -341,5 +341,12 @@
     "summary": "Start with one concrete outcome, a relevant proof point and a request a reader can answer.",
     "official_url": "https://xpoudy.com/tools/cold-email-sequence-builder/",
     "module": "toolbox-campaign"
+  },
+  {
+    "slug": "email-send-time-analyzer",
+    "title": "Email Send-Time Analyzer",
+    "summary": "Group logged sends in the recipient time zone to see when activity actually happened.",
+    "official_url": "https://xpoudy.com/tools/email-send-time-analyzer/",
+    "module": "toolbox-campaign"
   }
 ]

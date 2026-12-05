@@ -53,5 +53,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Bulk Bounce Report Analyzer](tools/bulk-bounce-report-analyzer/README.md) · [Live tool](https://xpoudy.com/tools/bulk-bounce-report-analyzer/)
 - [Deliverability Incident Timeline](tools/deliverability-incident-timeline/README.md) · [Live tool](https://xpoudy.com/tools/deliverability-incident-timeline/)
 - [Cold Email Sequence Builder](tools/cold-email-sequence-builder/README.md) · [Live tool](https://xpoudy.com/tools/cold-email-sequence-builder/)
+- [Email Send-Time Analyzer](tools/email-send-time-analyzer/README.md) · [Live tool](https://xpoudy.com/tools/email-send-time-analyzer/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
