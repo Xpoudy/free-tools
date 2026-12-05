@@ -57,5 +57,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [EML Viewer](tools/eml-viewer/README.md) · [Live tool](https://xpoudy.com/tools/eml-viewer/)
 - [Email Attachment Size Calculator](tools/email-attachment-size-calculator/README.md) · [Live tool](https://xpoudy.com/tools/email-attachment-size-calculator/)
 - [Subject Line & Preheader Tester](tools/subject-line-preheader-tester/README.md) · [Live tool](https://xpoudy.com/tools/subject-line-preheader-tester/)
+- [Email Signature Generator](tools/email-signature-generator/README.md) · [Live tool](https://xpoudy.com/tools/email-signature-generator/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

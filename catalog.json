@@ -369,5 +369,12 @@
     "summary": "Read the subject and preheader together at a narrow inbox width.",
     "official_url": "https://xpoudy.com/tools/subject-line-preheader-tester/",
     "module": "toolbox-compose"
+  },
+  {
+    "slug": "email-signature-generator",
+    "title": "Email Signature Generator",
+    "summary": "Build a signature with the details readers actually need.",
+    "official_url": "https://xpoudy.com/tools/email-signature-generator/",
+    "module": "toolbox-compose"
   }
 ]

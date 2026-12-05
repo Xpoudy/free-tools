@@ -264,6 +264,11 @@
       "slug": "subject-line-preheader-tester",
       "slot": "2026-12-05:07",
       "published_at": "2026-12-05T17:50:03+08:00"
+    },
+    {
+      "slug": "email-signature-generator",
+      "slot": "2026-12-05:08",
+      "published_at": "2026-12-05T19:53:54+08:00"
     }
   ]
 }
