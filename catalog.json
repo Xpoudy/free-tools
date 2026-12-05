@@ -334,5 +334,12 @@
     "summary": "Put sending changes and failure observations on one timeline.",
     "official_url": "https://xpoudy.com/tools/deliverability-incident-timeline/",
     "module": "toolbox-campaign"
+  },
+  {
+    "slug": "cold-email-sequence-builder",
+    "title": "Cold Email Sequence Builder",
+    "summary": "Start with one concrete outcome, a relevant proof point and a request a reader can answer.",
+    "official_url": "https://xpoudy.com/tools/cold-email-sequence-builder/",
+    "module": "toolbox-campaign"
   }
 ]

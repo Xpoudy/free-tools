@@ -239,6 +239,11 @@
       "slug": "deliverability-incident-timeline",
       "slot": "2026-12-05:02",
       "published_at": "2026-12-05T05:05:55+08:00"
+    },
+    {
+      "slug": "cold-email-sequence-builder",
+      "slot": "2026-12-05:03",
+      "published_at": "2026-12-05T09:30:24+08:00"
     }
   ]
 }
