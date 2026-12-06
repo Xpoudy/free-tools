@@ -397,5 +397,12 @@
     "summary": "Read image descriptions, headings and link labels as part of the email’s content.",
     "official_url": "https://xpoudy.com/tools/email-accessibility-checker/",
     "module": "toolbox-compose"
+  },
+  {
+    "slug": "email-css-inliner",
+    "title": "Email CSS Inliner",
+    "summary": "Inline styles a mail client should find directly on individual elements.",
+    "official_url": "https://xpoudy.com/tools/email-css-inliner/",
+    "module": "toolbox-compose"
   }
 ]
