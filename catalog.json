@@ -411,5 +411,12 @@
     "summary": "Create a plain-text alternative that preserves list order and visible link destinations.",
     "official_url": "https://xpoudy.com/tools/html-to-plain-text-email/",
     "module": "toolbox-compose"
+  },
+  {
+    "slug": "email-text-compare",
+    "title": "Email Text Compare",
+    "summary": "Compare the latest email draft against the approved version.",
+    "official_url": "https://xpoudy.com/tools/email-text-compare/",
+    "module": "toolbox-compose"
   }
 ]
