@@ -418,5 +418,12 @@
     "summary": "Compare the latest email draft against the approved version.",
     "official_url": "https://xpoudy.com/tools/email-text-compare/",
     "module": "toolbox-compose"
+  },
+  {
+    "slug": "whois-lookup",
+    "title": "Domain WHOIS & Age Lookup",
+    "summary": "Look up public domain registration data from an RDAP source.",
+    "official_url": "https://xpoudy.com/tools/whois-lookup/",
+    "module": "toolbox-domain"
   }
 ]
