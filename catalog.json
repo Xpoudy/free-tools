@@ -425,5 +425,12 @@
     "summary": "Look up public domain registration data from an RDAP source.",
     "official_url": "https://xpoudy.com/tools/whois-lookup/",
     "module": "toolbox-domain"
+  },
+  {
+    "slug": "ip-asn-lookup",
+    "title": "IP & ASN Lookup",
+    "summary": "Look up a published network registration for the address and inspect its range.",
+    "official_url": "https://xpoudy.com/tools/ip-asn-lookup/",
+    "module": "toolbox-domain"
   }
 ]
