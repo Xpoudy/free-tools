@@ -439,5 +439,12 @@
     "summary": "Use the prefix length to confirm where an IPv4 range starts and ends.",
     "official_url": "https://xpoudy.com/tools/subnet-calculator/",
     "module": "toolbox-domain"
+  },
+  {
+    "slug": "nameserver-delegation-checker",
+    "title": "Nameserver Delegation Checker",
+    "summary": "Compare the nameservers published at the parent with those expected for the zone.",
+    "official_url": "https://xpoudy.com/tools/nameserver-delegation-checker/",
+    "module": "toolbox-domain"
   }
 ]

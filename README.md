@@ -67,5 +67,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Domain WHOIS & Age Lookup](tools/whois-lookup/README.md) · [Live tool](https://xpoudy.com/tools/whois-lookup/)
 - [IP & ASN Lookup](tools/ip-asn-lookup/README.md) · [Live tool](https://xpoudy.com/tools/ip-asn-lookup/)
 - [Subnet & CIDR Calculator](tools/subnet-calculator/README.md) · [Live tool](https://xpoudy.com/tools/subnet-calculator/)
+- [Nameserver Delegation Checker](tools/nameserver-delegation-checker/README.md) · [Live tool](https://xpoudy.com/tools/nameserver-delegation-checker/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

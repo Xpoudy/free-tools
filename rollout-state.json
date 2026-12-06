@@ -314,6 +314,11 @@
       "slug": "subnet-calculator",
       "slot": "2026-12-07:00",
       "published_at": "2026-12-07T00:24:34+08:00"
+    },
+    {
+      "slug": "nameserver-delegation-checker",
+      "slot": "2026-12-07:01",
+      "published_at": "2026-12-07T02:42:22+08:00"
     }
   ]
 }
