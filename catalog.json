@@ -432,5 +432,12 @@
     "summary": "Look up a published network registration for the address and inspect its range.",
     "official_url": "https://xpoudy.com/tools/ip-asn-lookup/",
     "module": "toolbox-domain"
+  },
+  {
+    "slug": "subnet-calculator",
+    "title": "Subnet & CIDR Calculator",
+    "summary": "Use the prefix length to confirm where an IPv4 range starts and ends.",
+    "official_url": "https://xpoudy.com/tools/subnet-calculator/",
+    "module": "toolbox-domain"
   }
 ]
