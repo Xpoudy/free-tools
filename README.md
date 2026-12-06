@@ -62,5 +62,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Email HTML Compatibility Checker](tools/email-html-compatibility-checker/README.md) · [Live tool](https://xpoudy.com/tools/email-html-compatibility-checker/)
 - [Email Accessibility Checker](tools/email-accessibility-checker/README.md) · [Live tool](https://xpoudy.com/tools/email-accessibility-checker/)
 - [Email CSS Inliner](tools/email-css-inliner/README.md) · [Live tool](https://xpoudy.com/tools/email-css-inliner/)
+- [HTML to Plain Text Email Converter](tools/html-to-plain-text-email/README.md) · [Live tool](https://xpoudy.com/tools/html-to-plain-text-email/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

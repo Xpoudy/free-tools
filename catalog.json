@@ -404,5 +404,12 @@
     "summary": "Inline styles a mail client should find directly on individual elements.",
     "official_url": "https://xpoudy.com/tools/email-css-inliner/",
     "module": "toolbox-compose"
+  },
+  {
+    "slug": "html-to-plain-text-email",
+    "title": "HTML to Plain Text Email Converter",
+    "summary": "Create a plain-text alternative that preserves list order and visible link destinations.",
+    "official_url": "https://xpoudy.com/tools/html-to-plain-text-email/",
+    "module": "toolbox-compose"
   }
 ]

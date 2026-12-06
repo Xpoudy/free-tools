@@ -289,6 +289,11 @@
       "slug": "email-css-inliner",
       "slot": "2026-12-06:04",
       "published_at": "2026-12-06T10:55:50+08:00"
+    },
+    {
+      "slug": "html-to-plain-text-email",
+      "slot": "2026-12-06:05",
+      "published_at": "2026-12-06T12:56:49+08:00"
     }
   ]
 }
