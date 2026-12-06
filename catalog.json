@@ -446,5 +446,12 @@
     "summary": "Compare the nameservers published at the parent with those expected for the zone.",
     "official_url": "https://xpoudy.com/tools/nameserver-delegation-checker/",
     "module": "toolbox-domain"
+  },
+  {
+    "slug": "dnssec-checker",
+    "title": "DNSSEC Checker",
+    "summary": "Inspect the public DS and DNSKEY responses when reviewing a signed zone.",
+    "official_url": "https://xpoudy.com/tools/dnssec-checker/",
+    "module": "toolbox-domain"
   }
 ]
