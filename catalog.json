@@ -453,5 +453,12 @@
     "summary": "Inspect the public DS and DNSKEY responses when reviewing a signed zone.",
     "official_url": "https://xpoudy.com/tools/dnssec-checker/",
     "module": "toolbox-domain"
+  },
+  {
+    "slug": "bulk-mail-provider-lookup",
+    "title": "Bulk Mail Provider Lookup",
+    "summary": "Inspect MX routing across a set of company domains.",
+    "official_url": "https://xpoudy.com/tools/bulk-mail-provider-lookup/",
+    "module": "toolbox-domain"
   }
 ]
