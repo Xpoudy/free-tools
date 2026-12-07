@@ -495,5 +495,12 @@
     "summary": "Split an export into manageable imports while preserving the header in every part.",
     "official_url": "https://xpoudy.com/tools/csv-splitter/",
     "module": "toolbox-files"
+  },
+  {
+    "slug": "csv-merger",
+    "title": "CSV Merger",
+    "summary": "Merge exports by column name before importing.",
+    "official_url": "https://xpoudy.com/tools/csv-merger/",
+    "module": "toolbox-files"
   }
 ]

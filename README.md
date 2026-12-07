@@ -75,5 +75,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [DNS TXT Record Splitter](tools/dns-txt-record-splitter/README.md) · [Live tool](https://xpoudy.com/tools/dns-txt-record-splitter/)
 - [Punycode Converter](tools/punycode-converter/README.md) · [Live tool](https://xpoudy.com/tools/punycode-converter/)
 - [CSV Splitter](tools/csv-splitter/README.md) · [Live tool](https://xpoudy.com/tools/csv-splitter/)
+- [CSV Merger](tools/csv-merger/README.md) · [Live tool](https://xpoudy.com/tools/csv-merger/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
