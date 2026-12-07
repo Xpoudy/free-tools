@@ -516,5 +516,12 @@
     "summary": "Preserve identifiers like 00123 by treating them as text while converting.",
     "official_url": "https://xpoudy.com/tools/excel-csv-converter/",
     "module": "toolbox-files"
+  },
+  {
+    "slug": "json-csv-converter",
+    "title": "JSON ↔ CSV Converter",
+    "summary": "Flatten an array of objects into rows and review column names for nested fields.",
+    "official_url": "https://xpoudy.com/tools/json-csv-converter/",
+    "module": "toolbox-files"
   }
 ]

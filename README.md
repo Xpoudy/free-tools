@@ -78,5 +78,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [CSV Merger](tools/csv-merger/README.md) · [Live tool](https://xpoudy.com/tools/csv-merger/)
 - [CSV Viewer & Editor](tools/csv-editor/README.md) · [Live tool](https://xpoudy.com/tools/csv-editor/)
 - [Excel ↔ CSV Converter](tools/excel-csv-converter/README.md) · [Live tool](https://xpoudy.com/tools/excel-csv-converter/)
+- [JSON ↔ CSV Converter](tools/json-csv-converter/README.md) · [Live tool](https://xpoudy.com/tools/json-csv-converter/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
