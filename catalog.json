@@ -460,5 +460,12 @@
     "summary": "Inspect MX routing across a set of company domains.",
     "official_url": "https://xpoudy.com/tools/bulk-mail-provider-lookup/",
     "module": "toolbox-domain"
+  },
+  {
+    "slug": "dns-ttl-change-planner",
+    "title": "DNS TTL Change Planner",
+    "summary": "Plan when to lower a TTL ahead of a change.",
+    "official_url": "https://xpoudy.com/tools/dns-ttl-change-planner/",
+    "module": "toolbox-domain"
   }
 ]
