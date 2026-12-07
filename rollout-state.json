@@ -334,6 +334,11 @@
       "slug": "dns-ttl-change-planner",
       "slot": "2026-12-07:05",
       "published_at": "2026-12-07T13:29:05+08:00"
+    },
+    {
+      "slug": "dns-zone-file-validator",
+      "slot": "2026-12-07:06",
+      "published_at": "2026-12-07T15:31:08+08:00"
     }
   ]
 }

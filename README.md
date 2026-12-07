@@ -71,5 +71,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [DNSSEC Checker](tools/dnssec-checker/README.md) · [Live tool](https://xpoudy.com/tools/dnssec-checker/)
 - [Bulk Mail Provider Lookup](tools/bulk-mail-provider-lookup/README.md) · [Live tool](https://xpoudy.com/tools/bulk-mail-provider-lookup/)
 - [DNS TTL Change Planner](tools/dns-ttl-change-planner/README.md) · [Live tool](https://xpoudy.com/tools/dns-ttl-change-planner/)
+- [DNS Zone File Validator](tools/dns-zone-file-validator/README.md) · [Live tool](https://xpoudy.com/tools/dns-zone-file-validator/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

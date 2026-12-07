@@ -467,5 +467,12 @@
     "summary": "Plan when to lower a TTL ahead of a change.",
     "official_url": "https://xpoudy.com/tools/dns-ttl-change-planner/",
     "module": "toolbox-domain"
+  },
+  {
+    "slug": "dns-zone-file-validator",
+    "title": "DNS Zone File Validator",
+    "summary": "Check an exported zone for conflicting records before importing it.",
+    "official_url": "https://xpoudy.com/tools/dns-zone-file-validator/",
+    "module": "toolbox-domain"
   }
 ]
