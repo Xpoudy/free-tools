@@ -488,5 +488,12 @@
     "summary": "Convert a domain between its readable Unicode spelling and its ASCII DNS form.",
     "official_url": "https://xpoudy.com/tools/punycode-converter/",
     "module": "toolbox-domain"
+  },
+  {
+    "slug": "csv-splitter",
+    "title": "CSV Splitter",
+    "summary": "Split an export into manageable imports while preserving the header in every part.",
+    "official_url": "https://xpoudy.com/tools/csv-splitter/",
+    "module": "toolbox-files"
   }
 ]

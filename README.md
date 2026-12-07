@@ -74,5 +74,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [DNS Zone File Validator](tools/dns-zone-file-validator/README.md) · [Live tool](https://xpoudy.com/tools/dns-zone-file-validator/)
 - [DNS TXT Record Splitter](tools/dns-txt-record-splitter/README.md) · [Live tool](https://xpoudy.com/tools/dns-txt-record-splitter/)
 - [Punycode Converter](tools/punycode-converter/README.md) · [Live tool](https://xpoudy.com/tools/punycode-converter/)
+- [CSV Splitter](tools/csv-splitter/README.md) · [Live tool](https://xpoudy.com/tools/csv-splitter/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
