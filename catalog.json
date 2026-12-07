@@ -509,5 +509,12 @@
     "summary": "Review proposed contact changes in a browser before exporting a revised file.",
     "official_url": "https://xpoudy.com/tools/csv-editor/",
     "module": "toolbox-files"
+  },
+  {
+    "slug": "excel-csv-converter",
+    "title": "Excel ↔ CSV Converter",
+    "summary": "Preserve identifiers like 00123 by treating them as text while converting.",
+    "official_url": "https://xpoudy.com/tools/excel-csv-converter/",
+    "module": "toolbox-files"
   }
 ]
