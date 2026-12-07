@@ -474,5 +474,12 @@
     "summary": "Check an exported zone for conflicting records before importing it.",
     "official_url": "https://xpoudy.com/tools/dns-zone-file-validator/",
     "module": "toolbox-domain"
+  },
+  {
+    "slug": "dns-txt-record-splitter",
+    "title": "DNS TXT Record Splitter",
+    "summary": "Split long TXT data into quoted chunks sized for DNS.",
+    "official_url": "https://xpoudy.com/tools/dns-txt-record-splitter/",
+    "module": "toolbox-domain"
   }
 ]
