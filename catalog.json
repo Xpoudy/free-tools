@@ -481,5 +481,12 @@
     "summary": "Split long TXT data into quoted chunks sized for DNS.",
     "official_url": "https://xpoudy.com/tools/dns-txt-record-splitter/",
     "module": "toolbox-domain"
+  },
+  {
+    "slug": "punycode-converter",
+    "title": "Punycode Converter",
+    "summary": "Convert a domain between its readable Unicode spelling and its ASCII DNS form.",
+    "official_url": "https://xpoudy.com/tools/punycode-converter/",
+    "module": "toolbox-domain"
   }
 ]
