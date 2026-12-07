@@ -502,5 +502,12 @@
     "summary": "Merge exports by column name before importing.",
     "official_url": "https://xpoudy.com/tools/csv-merger/",
     "module": "toolbox-files"
+  },
+  {
+    "slug": "csv-editor",
+    "title": "CSV Viewer & Editor",
+    "summary": "Review proposed contact changes in a browser before exporting a revised file.",
+    "official_url": "https://xpoudy.com/tools/csv-editor/",
+    "module": "toolbox-files"
   }
 ]
