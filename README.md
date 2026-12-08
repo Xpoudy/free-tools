@@ -85,5 +85,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [PDF Table to CSV Converter](tools/pdf-table-to-csv/README.md) · [Live tool](https://xpoudy.com/tools/pdf-table-to-csv/)
 - [Email Extractor](tools/email-extractor/README.md) · [Live tool](https://xpoudy.com/tools/email-extractor/)
 - [Business Email Permutator](tools/business-email-permutator/README.md) · [Live tool](https://xpoudy.com/tools/business-email-permutator/)
+- [Email Domain Typo Checker](tools/email-domain-typo-checker/README.md) · [Live tool](https://xpoudy.com/tools/email-domain-typo-checker/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

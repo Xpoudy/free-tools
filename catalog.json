@@ -565,5 +565,12 @@
     "summary": "Generate common address patterns for a supplied name and company domain.",
     "official_url": "https://xpoudy.com/tools/business-email-permutator/",
     "module": "toolbox-leads"
+  },
+  {
+    "slug": "email-domain-typo-checker",
+    "title": "Email Domain Typo Checker",
+    "summary": "Find likely provider-name typos before importing a contact export.",
+    "official_url": "https://xpoudy.com/tools/email-domain-typo-checker/",
+    "module": "toolbox-leads"
   }
 ]
