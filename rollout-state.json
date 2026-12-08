@@ -399,6 +399,11 @@
       "slug": "email-extractor",
       "slot": "2026-12-08:08",
       "published_at": "2026-12-08T19:28:43+08:00"
+    },
+    {
+      "slug": "business-email-permutator",
+      "slot": "2026-12-08:09",
+      "published_at": "2026-12-08T21:53:13+08:00"
     }
   ]
 }

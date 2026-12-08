@@ -558,5 +558,12 @@
     "summary": "Pull addresses out of text you are authorized to process.",
     "official_url": "https://xpoudy.com/tools/email-extractor/",
     "module": "toolbox-leads"
+  },
+  {
+    "slug": "business-email-permutator",
+    "title": "Business Email Permutator",
+    "summary": "Generate common address patterns for a supplied name and company domain.",
+    "official_url": "https://xpoudy.com/tools/business-email-permutator/",
+    "module": "toolbox-leads"
   }
 ]
