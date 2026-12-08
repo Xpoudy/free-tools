@@ -537,5 +537,12 @@
     "summary": "Join additional columns to a lead file using an exact key.",
     "official_url": "https://xpoudy.com/tools/csv-join-lookup/",
     "module": "toolbox-files"
+  },
+  {
+    "slug": "crm-contact-import-formatter",
+    "title": "CRM Contact Import Formatter",
+    "summary": "Map source headers to the target CRM object before uploading.",
+    "official_url": "https://xpoudy.com/tools/crm-contact-import-formatter/",
+    "module": "toolbox-files"
   }
 ]
