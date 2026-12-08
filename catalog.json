@@ -523,5 +523,12 @@
     "summary": "Flatten an array of objects into rows and review column names for nested fields.",
     "official_url": "https://xpoudy.com/tools/json-csv-converter/",
     "module": "toolbox-files"
+  },
+  {
+    "slug": "csv-encoding-converter",
+    "title": "CSV Encoding & Delimiter Converter",
+    "summary": "Convert legacy files to UTF-8 and check the intended delimiter.",
+    "official_url": "https://xpoudy.com/tools/csv-encoding-converter/",
+    "module": "toolbox-files"
   }
 ]
