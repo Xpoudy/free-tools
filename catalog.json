@@ -551,5 +551,12 @@
     "summary": "Extract columns from a text-based PDF and confirm the preview before exporting.",
     "official_url": "https://xpoudy.com/tools/pdf-table-to-csv/",
     "module": "toolbox-files"
+  },
+  {
+    "slug": "email-extractor",
+    "title": "Email Extractor",
+    "summary": "Pull addresses out of text you are authorized to process.",
+    "official_url": "https://xpoudy.com/tools/email-extractor/",
+    "module": "toolbox-leads"
   }
 ]
