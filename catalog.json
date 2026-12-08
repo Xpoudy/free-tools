@@ -572,5 +572,12 @@
     "summary": "Find likely provider-name typos before importing a contact export.",
     "official_url": "https://xpoudy.com/tools/email-domain-typo-checker/",
     "module": "toolbox-leads"
+  },
+  {
+    "slug": "disposable-email-domain-checker",
+    "title": "Disposable Email Domain Checker",
+    "summary": "Compare domains with a bundled snapshot of disposable email providers.",
+    "official_url": "https://xpoudy.com/tools/disposable-email-domain-checker/",
+    "module": "toolbox-leads"
   }
 ]

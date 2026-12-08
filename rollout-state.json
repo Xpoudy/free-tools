@@ -409,6 +409,11 @@
       "slug": "email-domain-typo-checker",
       "slot": "2026-12-09:00",
       "published_at": "2026-12-09T00:16:25+08:00"
+    },
+    {
+      "slug": "disposable-email-domain-checker",
+      "slot": "2026-12-09:01",
+      "published_at": "2026-12-09T02:39:37+08:00"
     }
   ]
 }
