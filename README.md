@@ -80,5 +80,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Excel ↔ CSV Converter](tools/excel-csv-converter/README.md) · [Live tool](https://xpoudy.com/tools/excel-csv-converter/)
 - [JSON ↔ CSV Converter](tools/json-csv-converter/README.md) · [Live tool](https://xpoudy.com/tools/json-csv-converter/)
 - [CSV Encoding & Delimiter Converter](tools/csv-encoding-converter/README.md) · [Live tool](https://xpoudy.com/tools/csv-encoding-converter/)
+- [CSV Join & Lookup](tools/csv-join-lookup/README.md) · [Live tool](https://xpoudy.com/tools/csv-join-lookup/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

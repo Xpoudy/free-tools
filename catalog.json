@@ -530,5 +530,12 @@
     "summary": "Convert legacy files to UTF-8 and check the intended delimiter.",
     "official_url": "https://xpoudy.com/tools/csv-encoding-converter/",
     "module": "toolbox-files"
+  },
+  {
+    "slug": "csv-join-lookup",
+    "title": "CSV Join & Lookup",
+    "summary": "Join additional columns to a lead file using an exact key.",
+    "official_url": "https://xpoudy.com/tools/csv-join-lookup/",
+    "module": "toolbox-files"
   }
 ]
