@@ -87,5 +87,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Business Email Permutator](tools/business-email-permutator/README.md) · [Live tool](https://xpoudy.com/tools/business-email-permutator/)
 - [Email Domain Typo Checker](tools/email-domain-typo-checker/README.md) · [Live tool](https://xpoudy.com/tools/email-domain-typo-checker/)
 - [Disposable Email Domain Checker](tools/disposable-email-domain-checker/README.md) · [Live tool](https://xpoudy.com/tools/disposable-email-domain-checker/)
+- [Role-Based Email Finder](tools/role-based-email-finder/README.md) · [Live tool](https://xpoudy.com/tools/role-based-email-finder/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

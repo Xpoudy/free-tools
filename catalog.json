@@ -579,5 +579,12 @@
     "summary": "Compare domains with a bundled snapshot of disposable email providers.",
     "official_url": "https://xpoudy.com/tools/disposable-email-domain-checker/",
     "module": "toolbox-leads"
+  },
+  {
+    "slug": "role-based-email-finder",
+    "title": "Role-Based Email Finder",
+    "summary": "Flag addresses such as support or billing as likely shared mailboxes.",
+    "official_url": "https://xpoudy.com/tools/role-based-email-finder/",
+    "module": "toolbox-leads"
   }
 ]

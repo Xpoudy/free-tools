@@ -414,6 +414,11 @@
       "slug": "disposable-email-domain-checker",
       "slot": "2026-12-09:01",
       "published_at": "2026-12-09T02:39:37+08:00"
+    },
+    {
+      "slug": "role-based-email-finder",
+      "slot": "2026-12-09:02",
+      "published_at": "2026-12-09T05:06:39+08:00"
     }
   ]
 }
