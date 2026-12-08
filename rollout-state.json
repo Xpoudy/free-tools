@@ -389,6 +389,11 @@
       "slug": "crm-contact-import-formatter",
       "slot": "2026-12-08:06",
       "published_at": "2026-12-08T14:41:01+08:00"
+    },
+    {
+      "slug": "pdf-table-to-csv",
+      "slot": "2026-12-08:07",
+      "published_at": "2026-12-08T17:04:39+08:00"
     }
   ]
 }

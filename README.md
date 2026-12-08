@@ -82,5 +82,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [CSV Encoding & Delimiter Converter](tools/csv-encoding-converter/README.md) · [Live tool](https://xpoudy.com/tools/csv-encoding-converter/)
 - [CSV Join & Lookup](tools/csv-join-lookup/README.md) · [Live tool](https://xpoudy.com/tools/csv-join-lookup/)
 - [CRM Contact Import Formatter](tools/crm-contact-import-formatter/README.md) · [Live tool](https://xpoudy.com/tools/crm-contact-import-formatter/)
+- [PDF Table to CSV Converter](tools/pdf-table-to-csv/README.md) · [Live tool](https://xpoudy.com/tools/pdf-table-to-csv/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
