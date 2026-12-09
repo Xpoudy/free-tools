@@ -586,5 +586,12 @@
     "summary": "Flag addresses such as support or billing as likely shared mailboxes.",
     "official_url": "https://xpoudy.com/tools/role-based-email-finder/",
     "module": "toolbox-leads"
+  },
+  {
+    "slug": "lead-list-segmentation",
+    "title": "Lead List Segmentation Tool",
+    "summary": "Group contacts by a field that your team actually uses to make decisions.",
+    "official_url": "https://xpoudy.com/tools/lead-list-segmentation/",
+    "module": "toolbox-leads"
   }
 ]
