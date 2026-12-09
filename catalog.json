@@ -628,5 +628,12 @@
     "summary": "Convert contact rows into an address-book file and inspect the mapped fields first.",
     "official_url": "https://xpoudy.com/tools/csv-to-vcard-converter/",
     "module": "toolbox-leads"
+  },
+  {
+    "slug": "bulk-utm-builder",
+    "title": "Bulk UTM Builder",
+    "summary": "Apply consistent campaign tags to multiple links while retaining other URL parameters.",
+    "official_url": "https://xpoudy.com/tools/bulk-utm-builder/",
+    "module": "toolbox-measure"
   }
 ]
