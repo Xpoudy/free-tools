@@ -593,5 +593,12 @@
     "summary": "Group contacts by a field that your team actually uses to make decisions.",
     "official_url": "https://xpoudy.com/tools/lead-list-segmentation/",
     "module": "toolbox-leads"
+  },
+  {
+    "slug": "job-title-normalizer",
+    "title": "Job Title Normalizer",
+    "summary": "Translate inconsistent titles into a role family and seniority for review.",
+    "official_url": "https://xpoudy.com/tools/job-title-normalizer/",
+    "module": "toolbox-leads"
   }
 ]
