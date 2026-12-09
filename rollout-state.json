@@ -434,6 +434,11 @@
       "slug": "phone-number-formatter",
       "slot": "2026-12-09:06",
       "published_at": "2026-12-09T14:50:10+08:00"
+    },
+    {
+      "slug": "website-domain-extractor",
+      "slot": "2026-12-09:07",
+      "published_at": "2026-12-09T17:45:14+08:00"
     }
   ]
 }

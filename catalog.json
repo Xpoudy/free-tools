@@ -607,5 +607,12 @@
     "summary": "Convert a phone value to international E.164 form and keep its extension separately.",
     "official_url": "https://xpoudy.com/tools/phone-number-formatter/",
     "module": "toolbox-leads"
+  },
+  {
+    "slug": "website-domain-extractor",
+    "title": "Website Domain Extractor",
+    "summary": "Use registrable website domains to reconcile account data.",
+    "official_url": "https://xpoudy.com/tools/website-domain-extractor/",
+    "module": "toolbox-leads"
   }
 ]
