@@ -642,5 +642,12 @@
     "summary": "Review duplicate and missing tracking keys before sending a campaign.",
     "official_url": "https://xpoudy.com/tools/campaign-link-auditor/",
     "module": "toolbox-measure"
+  },
+  {
+    "slug": "mailto-link-generator",
+    "title": "Mailto Link Generator",
+    "summary": "Make a mailto link when a reader should open a draft in their own email client.",
+    "official_url": "https://xpoudy.com/tools/mailto-link-generator/",
+    "module": "toolbox-measure"
   }
 ]
