@@ -600,5 +600,12 @@
     "summary": "Translate inconsistent titles into a role family and seniority for review.",
     "official_url": "https://xpoudy.com/tools/job-title-normalizer/",
     "module": "toolbox-leads"
+  },
+  {
+    "slug": "phone-number-formatter",
+    "title": "Phone Number Formatter",
+    "summary": "Convert a phone value to international E.164 form and keep its extension separately.",
+    "official_url": "https://xpoudy.com/tools/phone-number-formatter/",
+    "module": "toolbox-leads"
   }
 ]

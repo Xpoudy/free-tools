@@ -429,6 +429,11 @@
       "slug": "job-title-normalizer",
       "slot": "2026-12-09:04",
       "published_at": "2026-12-09T11:03:24+08:00"
+    },
+    {
+      "slug": "phone-number-formatter",
+      "slot": "2026-12-09:06",
+      "published_at": "2026-12-09T14:50:10+08:00"
     }
   ]
 }

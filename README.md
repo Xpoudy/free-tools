@@ -90,5 +90,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Role-Based Email Finder](tools/role-based-email-finder/README.md) · [Live tool](https://xpoudy.com/tools/role-based-email-finder/)
 - [Lead List Segmentation Tool](tools/lead-list-segmentation/README.md) · [Live tool](https://xpoudy.com/tools/lead-list-segmentation/)
 - [Job Title Normalizer](tools/job-title-normalizer/README.md) · [Live tool](https://xpoudy.com/tools/job-title-normalizer/)
+- [Phone Number Formatter](tools/phone-number-formatter/README.md) · [Live tool](https://xpoudy.com/tools/phone-number-formatter/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
