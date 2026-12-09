@@ -97,5 +97,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Bulk UTM Builder](tools/bulk-utm-builder/README.md) · [Live tool](https://xpoudy.com/tools/bulk-utm-builder/)
 - [Campaign Link Auditor](tools/campaign-link-auditor/README.md) · [Live tool](https://xpoudy.com/tools/campaign-link-auditor/)
 - [Mailto Link Generator](tools/mailto-link-generator/README.md) · [Live tool](https://xpoudy.com/tools/mailto-link-generator/)
+- [Email Image Compressor](tools/email-image-compressor/README.md) · [Live tool](https://xpoudy.com/tools/email-image-compressor/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

@@ -649,5 +649,12 @@
     "summary": "Make a mailto link when a reader should open a draft in their own email client.",
     "official_url": "https://xpoudy.com/tools/mailto-link-generator/",
     "module": "toolbox-measure"
+  },
+  {
+    "slug": "email-image-compressor",
+    "title": "Email Image Compressor",
+    "summary": "Resize an email image to suit its display area and compare the exported bytes with your target.",
+    "official_url": "https://xpoudy.com/tools/email-image-compressor/",
+    "module": "toolbox-measure"
   }
 ]
