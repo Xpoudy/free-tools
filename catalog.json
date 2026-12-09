@@ -614,5 +614,12 @@
     "summary": "Use registrable website domains to reconcile account data.",
     "official_url": "https://xpoudy.com/tools/website-domain-extractor/",
     "module": "toolbox-leads"
+  },
+  {
+    "slug": "lead-account-matcher",
+    "title": "Lead-to-Account Matcher",
+    "summary": "Match leads to a current account export on a shared domain when available.",
+    "official_url": "https://xpoudy.com/tools/lead-account-matcher/",
+    "module": "toolbox-leads"
   }
 ]

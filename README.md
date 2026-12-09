@@ -92,5 +92,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Job Title Normalizer](tools/job-title-normalizer/README.md) · [Live tool](https://xpoudy.com/tools/job-title-normalizer/)
 - [Phone Number Formatter](tools/phone-number-formatter/README.md) · [Live tool](https://xpoudy.com/tools/phone-number-formatter/)
 - [Website Domain Extractor](tools/website-domain-extractor/README.md) · [Live tool](https://xpoudy.com/tools/website-domain-extractor/)
+- [Lead-to-Account Matcher](tools/lead-account-matcher/README.md) · [Live tool](https://xpoudy.com/tools/lead-account-matcher/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
