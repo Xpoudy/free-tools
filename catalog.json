@@ -621,5 +621,12 @@
     "summary": "Match leads to a current account export on a shared domain when available.",
     "official_url": "https://xpoudy.com/tools/lead-account-matcher/",
     "module": "toolbox-leads"
+  },
+  {
+    "slug": "csv-to-vcard-converter",
+    "title": "CSV to vCard Converter",
+    "summary": "Convert contact rows into an address-book file and inspect the mapped fields first.",
+    "official_url": "https://xpoudy.com/tools/csv-to-vcard-converter/",
+    "module": "toolbox-leads"
   }
 ]
