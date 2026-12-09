@@ -95,5 +95,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Lead-to-Account Matcher](tools/lead-account-matcher/README.md) · [Live tool](https://xpoudy.com/tools/lead-account-matcher/)
 - [CSV to vCard Converter](tools/csv-to-vcard-converter/README.md) · [Live tool](https://xpoudy.com/tools/csv-to-vcard-converter/)
 - [Bulk UTM Builder](tools/bulk-utm-builder/README.md) · [Live tool](https://xpoudy.com/tools/bulk-utm-builder/)
+- [Campaign Link Auditor](tools/campaign-link-auditor/README.md) · [Live tool](https://xpoudy.com/tools/campaign-link-auditor/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

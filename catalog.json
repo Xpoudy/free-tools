@@ -635,5 +635,12 @@
     "summary": "Apply consistent campaign tags to multiple links while retaining other URL parameters.",
     "official_url": "https://xpoudy.com/tools/bulk-utm-builder/",
     "module": "toolbox-measure"
+  },
+  {
+    "slug": "campaign-link-auditor",
+    "title": "Campaign Link Auditor",
+    "summary": "Review duplicate and missing tracking keys before sending a campaign.",
+    "official_url": "https://xpoudy.com/tools/campaign-link-auditor/",
+    "module": "toolbox-measure"
   }
 ]
