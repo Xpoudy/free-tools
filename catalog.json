@@ -670,5 +670,12 @@
     "summary": "Find the transition where contacts leave the outreach funnel.",
     "official_url": "https://xpoudy.com/tools/outreach-conversion-funnel-calculator/",
     "module": "toolbox-measure"
+  },
+  {
+    "slug": "email-complaint-unsubscribe-rate-calculator",
+    "title": "Complaint & Unsubscribe Rate Calculator",
+    "summary": "Calculate complaints and opt-outs separately per delivery.",
+    "official_url": "https://xpoudy.com/tools/email-complaint-unsubscribe-rate-calculator/",
+    "module": "toolbox-measure"
   }
 ]
