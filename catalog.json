@@ -663,5 +663,12 @@
     "summary": "Use unique recipients to compare opens and clicks.",
     "official_url": "https://xpoudy.com/tools/email-engagement-rate-calculator/",
     "module": "toolbox-measure"
+  },
+  {
+    "slug": "outreach-conversion-funnel-calculator",
+    "title": "Outreach Conversion Funnel Calculator",
+    "summary": "Find the transition where contacts leave the outreach funnel.",
+    "official_url": "https://xpoudy.com/tools/outreach-conversion-funnel-calculator/",
+    "module": "toolbox-measure"
   }
 ]

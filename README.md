@@ -99,5 +99,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Mailto Link Generator](tools/mailto-link-generator/README.md) · [Live tool](https://xpoudy.com/tools/mailto-link-generator/)
 - [Email Image Compressor](tools/email-image-compressor/README.md) · [Live tool](https://xpoudy.com/tools/email-image-compressor/)
 - [Email Engagement Rate Calculator](tools/email-engagement-rate-calculator/README.md) · [Live tool](https://xpoudy.com/tools/email-engagement-rate-calculator/)
+- [Outreach Conversion Funnel Calculator](tools/outreach-conversion-funnel-calculator/README.md) · [Live tool](https://xpoudy.com/tools/outreach-conversion-funnel-calculator/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
