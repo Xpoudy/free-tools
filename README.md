@@ -103,5 +103,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Complaint & Unsubscribe Rate Calculator](tools/email-complaint-unsubscribe-rate-calculator/README.md) · [Live tool](https://xpoudy.com/tools/email-complaint-unsubscribe-rate-calculator/)
 - [Email List Growth Calculator](tools/email-list-growth-calculator/README.md) · [Live tool](https://xpoudy.com/tools/email-list-growth-calculator/)
 - [Campaign Report Builder](tools/campaign-report-builder/README.md) · [Live tool](https://xpoudy.com/tools/campaign-report-builder/)
+- [Campaign QR Code Generator](tools/campaign-qr-code-generator/README.md) · [Live tool](https://xpoudy.com/tools/campaign-qr-code-generator/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

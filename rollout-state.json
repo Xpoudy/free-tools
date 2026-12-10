@@ -494,6 +494,11 @@
       "slug": "campaign-report-builder",
       "slot": "2026-12-10:08",
       "published_at": "2026-12-10T19:47:53+08:00"
+    },
+    {
+      "slug": "campaign-qr-code-generator",
+      "slot": "2026-12-10:09",
+      "published_at": "2026-12-10T21:52:26+08:00"
     }
   ]
 }

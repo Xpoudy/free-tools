@@ -691,5 +691,12 @@
     "summary": "Build a campaign summary with consistent definitions for delivery, reply and meeting counts.",
     "official_url": "https://xpoudy.com/tools/campaign-report-builder/",
     "module": "toolbox-measure"
+  },
+  {
+    "slug": "campaign-qr-code-generator",
+    "title": "Campaign QR Code Generator",
+    "summary": "Generate a static QR code from the exact destination URL.",
+    "official_url": "https://xpoudy.com/tools/campaign-qr-code-generator/",
+    "module": "toolbox-measure"
   }
 ]
