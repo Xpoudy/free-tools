@@ -684,5 +684,12 @@
     "summary": "Forecast net list size by including attrition as well as new contacts.",
     "official_url": "https://xpoudy.com/tools/email-list-growth-calculator/",
     "module": "toolbox-measure"
+  },
+  {
+    "slug": "campaign-report-builder",
+    "title": "Campaign Report Builder",
+    "summary": "Build a campaign summary with consistent definitions for delivery, reply and meeting counts.",
+    "official_url": "https://xpoudy.com/tools/campaign-report-builder/",
+    "module": "toolbox-measure"
   }
 ]
