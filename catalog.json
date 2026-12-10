@@ -677,5 +677,12 @@
     "summary": "Calculate complaints and opt-outs separately per delivery.",
     "official_url": "https://xpoudy.com/tools/email-complaint-unsubscribe-rate-calculator/",
     "module": "toolbox-measure"
+  },
+  {
+    "slug": "email-list-growth-calculator",
+    "title": "Email List Growth Calculator",
+    "summary": "Forecast net list size by including attrition as well as new contacts.",
+    "official_url": "https://xpoudy.com/tools/email-list-growth-calculator/",
+    "module": "toolbox-measure"
   }
 ]

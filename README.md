@@ -101,5 +101,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Email Engagement Rate Calculator](tools/email-engagement-rate-calculator/README.md) · [Live tool](https://xpoudy.com/tools/email-engagement-rate-calculator/)
 - [Outreach Conversion Funnel Calculator](tools/outreach-conversion-funnel-calculator/README.md) · [Live tool](https://xpoudy.com/tools/outreach-conversion-funnel-calculator/)
 - [Complaint & Unsubscribe Rate Calculator](tools/email-complaint-unsubscribe-rate-calculator/README.md) · [Live tool](https://xpoudy.com/tools/email-complaint-unsubscribe-rate-calculator/)
+- [Email List Growth Calculator](tools/email-list-growth-calculator/README.md) · [Live tool](https://xpoudy.com/tools/email-list-growth-calculator/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).

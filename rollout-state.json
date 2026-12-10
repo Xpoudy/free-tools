@@ -484,6 +484,11 @@
       "slug": "email-complaint-unsubscribe-rate-calculator",
       "slot": "2026-12-10:06",
       "published_at": "2026-12-10T14:46:53+08:00"
+    },
+    {
+      "slug": "email-list-growth-calculator",
+      "slot": "2026-12-10:07",
+      "published_at": "2026-12-10T17:42:46+08:00"
     }
   ]
 }
