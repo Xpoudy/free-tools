@@ -98,5 +98,6 @@ Run `python3 -m http.server 8000` from this directory and open `http://localhost
 - [Campaign Link Auditor](tools/campaign-link-auditor/README.md) · [Live tool](https://xpoudy.com/tools/campaign-link-auditor/)
 - [Mailto Link Generator](tools/mailto-link-generator/README.md) · [Live tool](https://xpoudy.com/tools/mailto-link-generator/)
 - [Email Image Compressor](tools/email-image-compressor/README.md) · [Live tool](https://xpoudy.com/tools/email-image-compressor/)
+- [Email Engagement Rate Calculator](tools/email-engagement-rate-calculator/README.md) · [Live tool](https://xpoudy.com/tools/email-engagement-rate-calculator/)
 
 [MIT license](LICENSE). Third-party notices are in [assets](assets/).
